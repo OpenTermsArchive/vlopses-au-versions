@@ -195,6 +195,7 @@ Help
 *   [Temu purchase protection](https://www.temu.com/au/temu-purchase-protection.html)
 *   [Sitemap](https://www.temu.com/au/sitemap.html)
 *   [Partner with Temu](https://www.temu.com/au/partner-with-temu.html)
+*   [Accessibility](https://www.temu.com/au/bgp_accessibility.html)
 
 Start Selling to Millions of Buyers on Temu
 
