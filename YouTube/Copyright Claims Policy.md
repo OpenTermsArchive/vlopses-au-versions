@@ -5,8 +5,8 @@ YouTube is designed to ensure that every player in our ecosystem can be successf
 
 This includes both protecting rightsholders and giving creators peace of mind so that they can focus on producing original content.
 
-*   [Copyright protection tools](#container-afbddfaefbfa-afbddfaefbfa-afbddfaefbfa-afbddfaefbfa)
-*   [Copyright claims appeals](#container-afbddfaefbfaf)
+*   [Copyright protection tools](#container-fddafcffcc)
+*   [Copyright claims appeals](#container-fcdfaabfefce)
 
 How YouTube’s Copyright Protection Tools work
 ---------------------------------------------
@@ -23,12 +23,12 @@ Available in more than 80 languages, all rightsholders have access to the webfor
 **What does it do?**  
 Rightsholders enter a few details of their request, which is then reviewed by YouTube to see if it meets the legal requirements for removing the reported content.  
   
-Rightsholders have access to powerful features, including the ability to ask YouTube to automatically prevent copies of the removed content from being reuploaded.
+Rights holders have access to powerful features, including the ability to ask YouTube to automatically prevent copies of the removed content from being reuploaded.
 
 ### Copyright Match Tool
 
 **Who’s it for?**  
-It helps creators and rightsholders to protect their content by automatically finding videos that are the same or very similar to ones previously uploaded.  
+It helps creators and rights holders protect their content by automatically finding videos that are the same or very similar to ones previously uploaded.  
   
 **What does it do?**  
 If a match is found, the creator or the rightsholder is notified. They can then review the video that potentially reused their content and decide whether to request the video's removal.
@@ -41,13 +41,13 @@ Rightsholders who have the most complex rights management needs and experience h
 **What does it do?**  
 Rightsholders can pre-determine rules for when content matches are found, choosing to block a whole video from being viewed, monetise the video by running ads against it or track the video's viewership stats.
 
-   ![Webform image](https://www.gstatic.com/marketing-cms/assets/images/66/9e/6368ca7b44a0991c0df610fc8881/frame-2134098093.svg)
+   ![webform-image](https://www.gstatic.com/marketing-cms/assets/images/66/9e/6368ca7b44a0991c0df610fc8881/frame-2134098093.svg)
 
 Play silent looping video Pause silent looping video
 
 Play silent looping video Pause silent looping video
 
-   ![Webform image](https://www.gstatic.com/marketing-cms/assets/images/66/9e/6368ca7b44a0991c0df610fc8881/frame-2134098093.svg)
+   ![webform-image](https://www.gstatic.com/marketing-cms/assets/images/66/9e/6368ca7b44a0991c0df610fc8881/frame-2134098093.svg)
 
 ### Webform
 
@@ -57,14 +57,14 @@ Available in more than 80 languages, all rightsholders have access to the webfor
 **What does it do?**  
 Rightsholders enter a few details of their request, which is then reviewed by YouTube to see if it meets the legal requirements for removing the reported content.  
   
-Rightsholders have access to powerful features, including the ability to ask YouTube to automatically prevent copies of the removed content from being reuploaded.
+Rights holders have access to powerful features, including the ability to ask YouTube to automatically prevent copies of the removed content from being reuploaded.
 
 Play silent looping video Pause silent looping video
 
 ### Copyright Match Tool
 
 **Who’s it for?**  
-It helps creators and rightsholders to protect their content by automatically finding videos that are the same or very similar to ones previously uploaded.  
+It helps creators and rights holders protect their content by automatically finding videos that are the same or very similar to ones previously uploaded.  
   
 **What does it do?**  
 If a match is found, the creator or the rightsholder is notified. They can then review the video that potentially reused their content and decide whether to request the video's removal.
@@ -87,14 +87,14 @@ We empower uploaders to report wrongful takedown requests, and we measure how of
 
 Of the more than 2 billion Content ID claims made in 2024, fewer than 1% have been disputed. Over 70% of those disputes succeeded, because claimants either voluntarily released the claim or did not respond within the 30-day window, resulting in the claim's release. ([Source](https://transparencyreport.google.com/youtube-copyright/intro))
 
-Explore more
+Explore More
 
 
 ----------------
 
-*   [YouTube Copyright Transparency Report](https://transparencyreport.google.com/youtube-copyright/intro)
+*   [YouTube Copyright Transparency Report](https://transparencyreport.google.com/youtube-copyright/intro?en_GB)
 *   [Copyright and rights management centre](https://support.google.com/youtube/topic/2676339?ref_topic=6151248&sjid=3522198452893595691-NC)
-*   [How to use the Copyright Match Tool](https://support.google.com/youtube/answer/15269184?sjid=10233159174352341243-NA)
+*   [How to use the Copyright Match Tool](https://support.google.com/youtube/answer/15269184?sjid=10233159174352341243-NA&en-GB)
 
 - - -
 
