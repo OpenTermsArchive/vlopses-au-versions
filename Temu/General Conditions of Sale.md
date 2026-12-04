@@ -146,7 +146,7 @@ For more information about Temu credit, please visit: About credit balance.
 
 Once the refund is processed, your financial institution will need additional time to have it reflected in your account. Refer to the following table for more details.
 
-![](https://mktimg.kwcdn.com/fancy-image-combine/0cbd3d/EV_1YuIo3S/9b184dfc40f04ee9968e15907276319c.png?imageView2/q/70/format/avif)
+![](https://mktimg.kwcdn.com/fancy-image-combine/0cbd3d/EV_1YuIo3S/d5a433e4e76e41f1aa8b99afe68b3308.png?imageView2/q/70/format/avif)
 
 7\. Important Notice
 
