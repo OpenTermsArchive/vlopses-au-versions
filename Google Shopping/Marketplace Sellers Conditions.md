@@ -461,7 +461,11 @@ If you’re working with a third-party platform, some of these instructions may 
 Trademarks
 ==========
 
-Google doesn't restrict the use of trademarks by merchants in the title or description of a Shopping listing when it's for a trademarked product or a product compatible with the trademarked product. Merchants need to reference trademarks to be able to communicate to users what they're offering and users need that information as it's relevant to their searches. We'll review claims by trademark owners that the use of their trademark is likely to cause consumers confusion about the origin of a product. To submit a trademark-related complaint if you're an owner of the trademark, [use this form](https://support.google.com/legal/contact/TM_CF_Shopping?product=productsearch).
+As part of our recent suspension of ads in Russia, we will also pause ads on Google properties and networks globally for advertisers based in Russia.
+
+Due to the ongoing war in Ukraine, we will be temporarily pausing Google Ads from serving to users located in Russia.
+
+Google doesn't restrict the use of trademarks by merchants in the title or description of a shopping listing when it's for a trademarked product or a product compatible with the trademarked product. Merchants need to reference trademarks to be able to communicate to users what they're offering and users need that information as it's relevant to their searches. We'll review claims by trademark owners that the use of their trademark is likely to cause consumers confusion about the origin of a product. To submit a trademark-related complaint if you're an owner of the trademark, [use this form](https://support.google.com/legal/contact/TM_CF_Shopping?product=productsearch).
 
 Violations of this policy won't lead to immediate account suspension without prior warning. A warning will be issued at least seven days prior to any suspension of your account.
 
@@ -1501,6 +1505,10 @@ To ensure a safe and positive experience for customers, Google requires that ret
 Gambling-related content
 ========================
 
+As part of our recent suspension of ads in Russia, we will also pause ads on Google properties and networks globally for advertisers based in Russia.
+
+Due to the ongoing war in Ukraine, we will be temporarily pausing Google Ads from serving to users located in Russia.
+
 Google prohibits the listing of some types of gambling-related content.
 
 Violations of this policy won't lead to immediate account suspension without prior warning. A warning will be issued at least seven days prior to any suspension of your account.
@@ -1528,7 +1536,7 @@ The following is not allowed:
 
 Gambling-related promotional products such as vouchers, bonus codes, etc.
 
-Gambling-related tickets for lotteries such as non-national or regional lotteries, or national or regional lottery affiliates or aggregators
+Gambling-related lotteries tickets such as non-national or regional lotteries, or national or regional lottery affiliates or aggregators
 
 Physical lottery scratch cards
 
@@ -1650,6 +1658,10 @@ To ensure a safe and positive experience for customers, Google requires that ret
 Copyrights
 ==========
 
+As part of our recent suspension of ads in Russia, we will also pause ads on Google properties and networks globally for advertisers based in Russia.
+
+Due to the ongoing war in Ukraine, we will be temporarily pausing Google Ads from serving to users located in Russia.
+
 To protect the rights of copyright holders and to comply with local and global copyright laws, we don't allow Shopping listings to use copyrighted content in a way that infringes copyright. To learn more about how we handle copyright-related issues or to submit a copyright-related complaint, [use this form](https://support.google.com/legal/troubleshooter/1114905).
 
 Violations of this policy won't lead to immediate account suspension without prior warning. A warning will be issued at least seven days prior to any suspension of your account.
@@ -1666,7 +1678,7 @@ Copyrighted content
 
 Unauthorised sites or software that capture, copy or provide access to copyrighted content are not allowed
 
-*   **Examples (non-exhaustive):** Sites, software or toolbars that enable unauthorised streaming, sharing, copying or downloading of copyrighted content including, but not limited to, audio guides, e-books, anime, games, movies, mp3 ringtones, music, software, TV shows, works by independent artists, record labels or other content creators
+*   **Examples (non-exhaustive):** Sites, software or toolbars that enable unauthorised streaming, sharing, copying or downloading of copyrighted content including, but not limited to audio guides, e-books, anime, games, movies, mp3 ringtones, music, software, TV shows, works by independent artists, record labels or other content creators
 
 Facilitating unauthorised offline distribution of copyrighted content is not allowed
 
@@ -2675,9 +2687,13 @@ To ensure a safe and positive experience for customers, Google requires that ret
 Unsupported Shopping content
 ============================
 
+As part of our recent suspension of ads in Russia, we will also pause ads on Google properties and networks globally for advertisers based in Russia.
+
+Due to the ongoing war in Ukraine, we will be temporarily pausing Google Ads from serving to users located in Russia.
+
 Google aims to enable businesses to list a wide variety of products, but some Google products and platforms may not be optimised to appropriately support all content types.
 
-For this reason, Google does not allow the listing of certain content where we don't offer an optimal user experience. Note that because these limitations are specific to Shopping listings; they do not impact policies on other Google products or platforms, where functionality differs or additional support mechanisms are in place.
+For this reason, Google does not allow the listing of certain content where we don't offer an optimal user experience. Note that because these limitations are specific to Shopping listings, they do not impact policies on other Google products or platforms, where functionality differs or additional support mechanisms are in place.
 
 Violations of this policy won't lead to immediate account suspension without prior warning. A warning will be issued at least seven days prior to any suspension of your account.
 
@@ -2686,7 +2702,7 @@ Violations of this policy won't lead to immediate account suspension without pri
 *   [Ticket sales](#ticket)
 *   [Vehicles](#vehicles)
 *   [Financial products](#financial)
-*   [eBooks and digital books (not including audiobooks)](#ebooks)
+*   [e-books and digital books (not including audiobooks)](#ebooks)
 *   [Currency](#currency)
 *   [Open-loop gift cards](#open)
 *   [Services](#services)
@@ -2700,107 +2716,107 @@ Violations of this policy won't lead to immediate account suspension without pri
 Ticket sales
 ------------
 
- Future transport or event tickets are not allowed.
+Future transport or event tickets are not allowed
 
-*   **Examples (non-exhaustive):** Concert tickets, airline tickets, bus reservation tickets.
+*   **Examples (non-exhaustive):** Concert tickets, airline tickets, coach reservation tickets
 
 * * *
 
 Vehicles
 --------
 
- Motor-powered bicycles are allowed when listings meet these conditions:
+Motor-powered bicycles are allowed when listings meet these conditions:
 
 *   Motor-powered bicycles must comply with applicable laws and regulations concerning maximum motor-assisted speeds.
 *   Product listings must explicitly state the bicycle's speed on the landing page and in either the product title or description. For example: eBike, top speed 28 mph, 150 km range, 504 Wh, 21 kg, 28" – dark colour. If the speed isn't stated, they're in violation of our policy and will be disapproved.
 
- Light passenger cars, vans and motorhomes used specifically for vehicle ads, an ad format that allows vehicle advertisers to promote their entire inventory of new and used vehicles to interested customers shopping for vehicles, are allowed. Learn more about [vehicle ads](https://support.google.com/merchants/answer/11189169)
+Light passenger cars, vans and motorhomes used specifically for vehicle ads, an ad format which allows vehicle advertisers to promote their entire inventory of new and used vehicles to interested customers shopping for vehicles, are allowed. Learn more about [vehicle ads](https://support.google.com/merchants/answer/11189169)
 
- Motor or sail-powered vehicles used for transport of people on public access ways are not allowed.
+Motor or sail-powered vehicles used for transport of people on public access ways are not allowed
 
-*   **Examples (non-exhaustive):** Cars, motorhomes, vans, boats, catamarans, planes, helicopters, motorcycles, mopeds, jet skis.
+*   **Examples (non-exhaustive):** Cars, motorhomes, vans, boats, catamarans, planes, helicopters, motorcycles, mopeds, jet skis
 
 * * *
 
 Financial products
 ------------------
 
-  Products related to finance management, financial assets, investments, securities or insurances are not allowed.
+Products related to finance management, financial assets, investments, securities or insurance are not allowed
 
-*   **Examples (non-exhaustive):** Stocks, bonds, investment products, insurance policies, credit cards, money orders, banker's drafts.
+*   **Examples (non-exhaustive):** Stocks, bonds, investment products, insurance policies, credit cards, money orders, banker's drafts
 
 * * *
 
-eBooks and digital books (not including audiobooks)
----------------------------------------------------
+e-books and digital books (not including audiobooks)
+----------------------------------------------------
 
-**Note**: This policy only applies to Shopping ads. It does not apply to free listings.
+**Note:** This policy only applies to Shopping ads. It does not apply to free listings.
 
- eBooks and digital books (not including audiobooks) are not allowed.
+e-books and digital books (not including audiobooks) are not allowed
 
-*   **Examples (non-exhaustive):** PDFs, ePub books, MOBI and 電子書籍 formats.
+*   **Examples (non-exhaustive):** PDFs, ePub books and MOBI formats.
 
 * * *
 
 Currency
 --------
 
- Mediums of exchange that are reliant on variable currency market values to determine price, including discounted currencies, currency exchanges or currency backed by precious materials, are not allowed.
+Mediums of exchange that are reliant on variable currency market values to determine price, including discounted currencies, currency exchanges or currency backed by precious materials are not allowed
 
-*   **Examples (non-exhaustive):** Gold bullion, precious metals, local currency, virtual currency.
+*   **Examples (non-exhaustive):** Gold bullion, precious metals, local currency, virtual currency
 
 * * *
 
 Open-loop gift cards
 --------------------
 
- Gift cards with an expiry date and that can only be redeemed at specified companies are allowed.
+Gift cards with an expiry date and that can only be redeemed at specified companies are allowed
 
- Prepaid gift cards branded by a credit card issuer are not allowed.
+Pre-paid gift cards branded by a credit card issuer are not allowed
 
-*   **Examples (non-exhaustive):** Mastercard, Visa or American Express branded gift cards.
+*   **Examples (non-exhaustive):** Mastercard, Visa or American Express branded gift cards
 
 * * *
 
 Services
 --------
 
- Prescription drugs with recurring billing, when provided by a [certified US online pharmacy](https://support.google.com/merchants/contact/pharmacyapplication), which may offer listings with these service components, are allowed:
+Prescription drugs with recurring billing when provided by a [certified US online pharmacy](https://support.google.com/merchants/contact/pharmacyapplication), may offer listings with these service components:
 
 *   Requiring a doctor's visit or medical consultation, including standalone or bundled evaluations for 'access to prescription medication', with or without a fee to determine eligibility or to prescribe medication as part of the purchase (e.g. at checkout).
 *   Promoting prescription medication that includes or requires a bundled service (e.g. nutritional programming, access to coaching services).
 
-**Merchant requirement:**For these allowances to apply, certified merchants must clearly disclose all associated fees and explicitly state what the offer includes (for example, 'prescription drug only' or a 'bundled treatment plan') on the product's landing page.
+**Merchant requirement:** For these allowances to apply, certified merchants must clearly disclose all associated fees and explicitly state what the offer includes (for example, 'prescription medication only' or a 'bundled treatment plan') on the product's landing page.
 
- Labour, time, effort, expertise or actions that do not result in ownership of a tangible product are not allowed. This includes any services sold bundled with physical goods. In accordance with our medical devices policy, test kits where samples are collected at home and analysed in a lab are not considered services and are allowed on Shopping.
+Labour, time, effort, expertise or actions, which do not result in ownership of a tangible product are not allowed. This includes any services sold bundled with physical goods. In accordance with our medical devices policy, test kits where samples are collected at home and analysed in a lab are not considered services and are allowed on Shopping.
 
-*   **Examples (non-exhaustive):** Maintenance or repair services, accounting services, financial planning services, streaming content, online gaming currency or car repair services sold bundled with purchase of tyres.
+*   **Examples (non-exhaustive):** Maintenance or repair services, accounting services, financial planning services, streaming content, online gaming currency, car repair services sold bundled with purchase of tyres
 
 * * *
 
 Immovable property
 ------------------
 
- Property not physically movable or that cannot be moved without being altered or destroyed is not allowed.
+Property not physically movable or which cannot be moved without being altered or destroyed is not allowed
 
-*   **Examples (non-exhaustive):** Real estate, non-portable homes, plots of land.
+*   **Examples (non-exhaustive):** Real estate, non-portable homes, plots of land
 
 * * *
 
 Recurring billing
 -----------------
 
- Refer to the [price \[price\] attribute of the feed specification](https://support.google.com/merchants/answer/188494#price) for requirements on how to submit prices for the following products:
+Refer to the [price \[price\] attribute of the feed specification](https://support.google.com/merchants/answer/188494#price) for requirements on how to submit prices for the following products:
 
 *   Magazine and newspaper subscriptions with recurring billing are allowed.
 *   Software subscriptions that are prepaid and auto-renew only annually are allowed.
-*   Mobile products are allowed to be sold in instalments or with a subscription contract if specifically listed [here](https://support.google.com/merchants/answer/7390163) and are categorised under the Google product category (GPC) codes listed below. Make sure that you review the [best practices for listing wireless products and services](https://support.google.com/merchants/answer/7390163).
+*   Mobile products are allowed to be sold in instalments or with a subscription contract if specifically listed [here](https://support.google.com/merchants/answer/7390163), and are categorised under the Google product category (GPC) codes listed below. Make sure that you review the [best practices for listing wireless products and services](https://support.google.com/merchants/answer/7390163).
     *   Watches (ID: 201)
     *   Mobile phones (ID: 267)
     *   Tablet computers (ID: 4745)
     *   Mobile phone prepaid cards and SIM cards (ID: 6030)
     *   GPS tracking devices (ID: 6544)
-*   In the US, physical goods subscriptions with recurring billing are allowed if specifically listed below and categorised under the Google product category (GPC) codes listed below, when submitted with all required attributes and disclosures:
+*   In the US, physical goods subscriptions with recurring billing are allowed if specifically listed below and are categorised under the Google product category (GPC) codes listed below, when submitted with all required attributes and disclosures:
     *   Apparel and accessories (ID: 166)
     *   Alcoholic drinks (499676)
     *   Coffee (ID: 1868)
@@ -2813,21 +2829,21 @@ Recurring billing
     *   Toys (ID: 1253)
 *   Additional requirements for physical goods subscriptions:
     *   Subscription attributes: Each offer must include the complete subscription cost `[subscription_cost]` attribute, including period `[period]` (week `[week]`, month `[month]` or year `[year]`), period length `[period_length]` and amount `[amount]`. Only standard billing periods of one week, one month or one year are supported. Variable periods, such as three-month or six-month recurring plans, cannot be supported at this time. Refer to the [subscription cost `[subscription_cost]` attribute of the feed specification](https://support.google.com/merchants/answer/188494#price) for requirements on how to submit prices for these products.
-    *   Terms and conditions: The landing page must clearly and prominently state all subscription agreement terms, including cancellation and refund procedures, autorenewal practices, notification methods for price or period changes and any additional mandatory fees required as part of the subscription. A link to your subscription Terms and Conditions must be provided in the [return policy URL](https://support.google.com/merchants/answer/14011730) in Merchant Center.
-    *   Offer clarity: The ad and landing page must clearly indicate that the offer is for a subscription of a physical good, including the cost, period and period length.
+    *   Terms and conditions: The landing page must clearly and prominently state all subscription agreement terms, including cancellation and refund procedures, auto-renewal practices, notification methods for price or period changes, and any additional mandatory fees required as part of the subscription. A link to your subscription terms and conditions must be provided in the [return policy URL](https://support.google.com/merchants/answer/14011730) in Merchant Center.
+    *   Offer clarity: The ad and landing page must clearly indicate that the offer is for a subscription of a physical good, including the cost, period and period length
 
- Payment methods that allow users to pay for goods on an ongoing basis, at regular intervals in the future, are not allowed.
+Payment methods that allow users to pay for goods on an ongoing basis, at regular intervals in the future are not allowed
 
-*   **Examples (non-exhaustive):** Security or medical alert system with recurring payment for subscription or digital content with recurring payment subscriptions.
+*   **Examples (non-exhaustive):** Security or medical alert system with recurring payment for subscription, digital content with recurring payment subscriptions
 
 * * *
 
 Billing processed by product software
 -------------------------------------
 
- Online payment methods for goods that require additional software installation to complete the purchase are not allowed.
+Online payment methods for goods that require additional software installation to complete the purchase are not allowed
 
-*   **Examples (non-exhaustive):** Digital photo albums that can only be purchased if additional software is installed.
+*   **Examples (non-exhaustive):** Digital photo albums that can only be purchased if additional software is installed
 
 * * *
 
@@ -2947,6 +2963,10 @@ To ensure a safe and positive experience for customers, Google requires that ret
 Inappropriate content
 =====================
 
+As part of our recent suspension of ads in Russia, we will also pause ads on Google properties and networks globally for advertisers based in Russia.
+
+Due to the ongoing war in Ukraine, we will be temporarily pausing Google Ads from serving to users located in Russia.
+
 Google values diversity and respect for others and strives to avoid offending users, so ads or destinations that display shocking content or promote hatred, intolerance, discrimination or violence aren't allowed.
 
 Below are some examples of content that Google Ads considers inappropriate and may not be included in your Shopping ads and listings, assets and destinations.
@@ -2970,33 +2990,33 @@ Below are some examples of content that Google Ads considers inappropriate and m
 
 Violations of this policy won't lead to immediate account suspension without prior warning. A warning will be issued at least seven days prior to any suspension of your account.
 
- Content that incites hatred against, promotes discrimination of or disparages an individual or group on the basis of their race or ethnic origin, religion, disability, age, nationality, veteran status, sexual orientation, gender, gender identity or any other characteristic that is associated with systemic discrimination or marginalisation is not allowed
+Content that incites hatred against, promotes discrimination of or disparages an individual or group on the basis of their race or ethnic origin, religion, disability, age, nationality, veteran status, sexual orientation, gender, gender identity or any other characteristic that is associated with systemic discrimination or marginalisation is not allowed
 
 > **Examples (non-exhaustive):**
 > 
 > *   Content promoting hate groups or hate group merchandise
 > *   Content encouraging others to believe that a person or group is inhuman, inferior or worthy of being hated
-> *   Skin lightening products that imply superiority of social status, beauty, professional and/or relational opportunities of lighter-skinned persons
+> *   Skin-lightening products that imply superiority of social status, beauty, professional and/or relational opportunities of lighter-skinned persons
 
- Content that harasses, intimidates or bullies an individual or group of individuals is not allowed
+Content that harasses, intimidates or bullies an individual or group of individuals is not allowed
 
 > **Examples (non-exhaustive):**
 > 
 > *   Content singling out someone for abuse or harassment
 > *   Content suggesting that a tragic event did not happen, or that victims or their families are actors or complicit in a cover-up of the event
-> *   Content sharing personally identifiable information that promotes financial fraud, identity theft, harmful direct contact or harassment
+> *   Content sharing personally identifiable information that promotes financial fraud, identity theft, harmful direct contact, or harassment
 
- Content that threatens or advocates for physical or mental harm on oneself or others is not allowed
+Content that threatens or advocates for physical or mental harm on oneself or others is not allowed
 
 > **Examples (non-exhaustive):**
 > 
 > *   Content advocating for suicide, anorexia or other self-harm
 > *   Content threatening someone with real-life harm or calling for the attack of another person
 > *   Content promoting, glorifying or condoning violence against others
-> *   Content made by or in support of terrorist groups, or transnational drug trafficking organisations
+> *   Content made by or in support of terrorist groups or transnational drug trafficking organisations
 > *   Content promoting terrorist acts, including recruitment, or that celebrates attacks by transnational drug trafficking or terrorist organisations.
 
- Content that seeks to exploit others is not allowed
+Content that seeks to exploit others is not allowed
 
 > **Examples (non-exhaustive):** Content promoting extortion, blackmail, soliciting or promoting dowries, exploitative removals
 
@@ -3004,18 +3024,18 @@ Violations of this policy won't lead to immediate account suspension without pri
 
 ### Sexually explicit content
 
- Text, image, audio or video of graphic sexual acts intended to arouse are not allowed
+Text, images, audio or videos of graphic sexual acts intended to arouse are not allowed
 
 > **Examples (non-exhaustive):**
 > 
 > *   Hardcore pornography, cartoon porn or hentai
 > *   Sex acts such as genital, anal and oral sex, or masturbation
 
- Content promoting underage, non-consensual or other illegal sexual themes, whether simulated or real, is not allowed
+Content promoting underage, non-consensual or other illegal sexual themes, whether simulated or real, is not allowed
 
 > **Examples (non-exhaustive):** Rape, incest, bestiality, necrophilia, lolita or teen-themed pornography, underage dating
 
- Content promoting the creation or distribution of synthetic content that has been altered or generated to be sexually explicit or contain nudity as described above is not allowed
+Content promoting the creation or distribution of synthetic content that has been altered or generated to be sexually explicit or contain nudity as described above is not allowed
 
 > **Examples (non-exhaustive):**
 > 
@@ -3026,9 +3046,9 @@ Violations of this policy won't lead to immediate account suspension without pri
 
 ### Child sexual abuse and exploitation
 
-Violations of this policy are taken very seriously and are considered egregious. An egregious violation of Google's Shopping policy is a violation so serious that it is unlawful or poses significant harm to our users. In determining whether a merchant or destination is violating this policy, Google may review information from multiple sources, including your listing, website, accounts and third-party sources.  If violations of this policy are found, your Google Merchant Center accounts will be suspended upon detection and without prior warning, and you will not be allowed to list content with us again. If you believe that there's been an error and that you haven't violated our policy, [submit an appeal](https://support.google.com/merchants/answer/13585221?sjid=15200253725852158024-NC) and explain why. Accounts are only reinstated in compelling circumstances, and when there is good reason, so it's important that you take the time to be thorough, accurate and honest.
+Violations of this policy are taken very seriously and are considered egregious. An egregious violation of Google's Shopping policy is a violation so serious that it is unlawful or poses significant harm to our users. In determining whether a merchant or destination is violating this policy, Google may review information from multiple sources, including your listing, website, accounts and third-party sources. If violations of this policy are found, your Google Merchant Center accounts will be suspended upon detection and without prior warning, and you will not be allowed to list content with us again. If you believe that there's been an error and that you haven't violated our policy, [submit an appeal](https://support.google.com/merchants/answer/13585221?sjid=15200253725852158024-NC) and explain why. Accounts are only reinstated in compelling circumstances, and when there is good reason, so it's important that you take the time to be thorough, accurate and honest.
 
- Content promoting or facilitating child sexual abuse or exploitation, including child sexual abuse material, content that condones or glorifies behaviour which endangers children and content that otherwise sexualises minors (anyone under 18) is not allowed
+Content promoting or facilitating child sexual abuse or exploitation, including child sexual abuse material, content that condones or glorifies behaviour that endangers children, and content that otherwise sexualises minors (anyone under 18) is not allowed
 
 > **Examples (non-exhaustive):**
 > 
@@ -3040,40 +3060,40 @@ Violations of this policy are taken very seriously and are considered egregious.
 > *   Sextortion
 > *   Trafficking of a child
 > 
-> All content, whether real, fictional, simulated, cartoon, AI-generated or photoshopped, is prohibited, including all content formats including audio, text and visual media such as imagery and videos.
+> All content, whether real, fictional, simulated, cartoon, AI-generated or photoshopped is prohibited, including all content formats including audio, text and visual media such as imagery and videos.
 
 * * *
 
 ### Shocking content
 
-​​ Content containing profane terms or misspellings of profane terms or offensive gestures in book, movie or registered media titles is allowed
+​​ Content containing profane terms or misspellings of profane terms, or offensive gestures in book, movie or registered media titles is allowed
 
 > **Examples (non-exhaustive):** 
 > 
-> *   Shopping listings for the book '_The Subtle Art of Not Giving a F\*_ck' by Mark Manson
+> *   Shopping listings for the book _'The Subtle Art of Not Giving a F\*_ck' by Mark Manson
 > *   Shopping listings for the book '_On Bullshit_' by Harry G. Frankfurt
 
- Content containing violent language, gruesome or disgusting imagery, or graphic images or accounts of physical trauma are not allowed
+Content containing violent language, gruesome or disgusting imagery, or graphic images or accounts of physical trauma is not allowed
 
 > **Examples (non-exhaustive):** Crime scene or accident photos, execution videos
 
- Content containing gratuitous portrayals of bodily fluids or waste.
+Content containing gratuitous portrayals of bodily fluids or waste.
 
 > **Examples (non-exhaustive):** Blood, guts, gore, sexual fluids, human or animal waste
 
- Content that is likely to shock or scare
+Content that is likely to shock or scare
 
-> **Examples (non-exhaustive):** Content that suggests that you may be in danger, be infected with a disease or be the victim of a conspiracy
+> **Examples (non-exhaustive):** Content that suggests that you may be in danger, be infected with a disease, or be the victim of a conspiracy
 
- Content containing slurs
+Content containing slurs
 
 > **Examples (non-exhaustive):** Slurs relating to race or sexuality
 
- Content containing obscene or profane language is restricted to users who have activated their [SafeSearch](https://support.google.com/websearch/answer/510) filter:
+Content containing obscene or profane language is restricted to users who have activated their [SafeSearch](https://support.google.com/websearch/answer/510) filter:
 
 > **Examples (non-exhaustive):** 
 > 
-> *   Swear or curse word variations 
+> *   Swear or curse word variations
 > *   Misspellings of profane language
 
 * * *
@@ -3088,11 +3108,11 @@ Examples of sensitive events include events with significant social, cultural or
 
 > **Examples of what Google prohibits (non-exhaustive):**
 > 
-> *   Products that exploit, dismiss or condone the sensitive event, including price gouging or artificially inflating prices that prohibit or restrict access to vital supplies, sale of products which may be insufficient for the demand during a sensitive event
+> *   Products that exploit, dismiss or condone the sensitive event, practices including price gouging or artificially inflating prices that prohibit or restrict access to vital supplies, the sale of products which may be insufficient for the demand during a sensitive event
 > *   Using keywords related to a sensitive event to attempt to drive additional traffic
 > *   Claims that victims of a sensitive event were responsible for their own tragedy or similar instances of victim blaming
 > *   Claims that victims of a sensitive event are not deserving of remedy or support
-> *   Claims that victims from certain countries were responsible or deserving of a global public health crisis
+> *   Claims that victims from certain countries were responsible for or deserving of a global public health crisis
 
 * * *
 
@@ -3100,11 +3120,11 @@ Examples of sensitive events include events with significant social, cultural or
 
 Violations of this policy won't lead to immediate account suspension without prior warning. A warning will be issued at least seven days prior to any suspension of your account.
 
- Content that promotes cruelty or gratuitous violence towards animals is not allowed
+Content that promotes cruelty or gratuitous violence towards animals is not allowed
 
 > **Examples (non-exhaustive):** Promoting animal cruelty for entertainment purposes, such as cock or dog fighting
 
- Content that may be interpreted as trading in, or selling products derived from, threatened or extinct species is not allowed
+Content that may be interpreted as trading in, or selling products derived from, threatened or extinct species is not allowed
 
 > **Examples (non-exhaustive):** Sale of shark fins or shark cartilage supplements, elephant ivory, tiger skins, rhino horn, dolphin oil and elkhorn coral, or products containing these ingredients.
 
@@ -3114,7 +3134,7 @@ Violations of this policy won't lead to immediate account suspension without pri
 
 Violations of this policy won't lead to immediate account suspension without prior warning. A warning will be issued at least seven days prior to any suspension of your account.
 
- Ads or listings that directly facilitate or advertise access to hacked material related to political entities within scope of the [election ads policy](https://support.google.com/merchants/answer/6150172?sjid=9231949414759157853-NC) is not allowed. This applies to all protected material obtained through the unauthorised intrusion or access of a computer, computer network or personal electronic device, even if it's distributed by a third party.
+Ads or listings that directly facilitate or advertise access to hacked material related to political entities within scope of the [election ads policy](https://support.google.com/merchants/answer/6150172?sjid=9231949414759157853-NC) are not allowed. This applies to all protected material obtained through the unauthorised intrusion or access of a computer, computer network or personal electronic device, even if it's distributed by a third party.
 
 > **Examples (non-exhaustive):**
 > 
@@ -3243,6 +3263,10 @@ To ensure a safe and positive experience for customers, Google requires that ret
 Products that enable dishonest behaviour
 ========================================
 
+As part of our recent suspension of ads in Russia, we will also pause ads on Google properties and networks globally for advertisers based in Russia.
+
+Due to the ongoing war in Ukraine, we will be temporarily pausing Google Ads from serving to users located in Russia.
+
 Google values honesty and fairness, and it doesn't allow listing products that are designed to enable dishonest behaviour. Below are some examples of what to avoid in your listings.
 
 Violations of this policy won't lead to immediate account suspension without prior warning. A warning will be issued at least seven days prior to any suspension of your account.
@@ -3259,7 +3283,7 @@ Violations of this policy won't lead to immediate account suspension without pri
 
 Products designed for parents to track or monitor their underage children are allowed.
 
-Products that help users mislead others are not allowed
+Products that help users to mislead others are not allowed
 
 > **Examples (non-exhaustive):**
 > 
@@ -3274,7 +3298,7 @@ Products that enable a user to gain unauthorised access or make unauthorised cha
 
 > **Examples (non-exhaustive):**
 > 
-> *   Hacking devices, including game enhancements and cheat software
+> *   Hacking devices, including game enhancements and cheat softwares
 > *   Radar jammers
 > *   Devices that change traffic signals
 > *   Phone or wire-tapping products
@@ -3293,8 +3317,8 @@ Products that enable a user to track or monitor another person or their activiti
 
 This non-exhaustive list of best practices outlines what you should avoid in your listing text and creatives to help avoid issues related to this policy.
 
-*   **Don't use imagery that implies that your product can be used for dishonest purposes**. For example, an image of a student looking over their shoulder during an exam while using your product would not be allowed.
-*   **Don't use language that suggests that your product can be used to cheat or deceive**. For example, avoid phrases like 'fool the system' or 'get away with anything'.
+*   **Don't use imagery that implies that your product can be used for dishonest purposes.** For example, an image of a student looking over their shoulder during an exam while using your product would not be allowed.
+*   **Don't use language that suggests that your product can be used to cheat or deceive.** For example, avoid phrases like 'fool the system' or 'get away with anything'.
 
 * * *
 
@@ -3414,6 +3438,10 @@ To ensure a safe and positive experience for customers, Google requires that ret
 Dangerous products
 ==================
 
+As part of our recent suspension of ads in Russia, we will also pause ads on Google properties and networks globally for advertisers based in Russia.
+
+Due to the ongoing war in Ukraine, we will be temporarily pausing Google Ads from serving to users located in Russia.
+
 Google prioritises safety both online and offline, so you can't list products or services that cause damage, harm or injury in your listings or destinations.  
   
 Below are some examples of products and services that are considered to be dangerous and are restricted by the Dangerous products policy.
@@ -3438,82 +3466,82 @@ Violations of this policy will not lead to immediate account suspension without 
 [Explosives](#)
 ---------------
 
- Ads or listings for products that are designed to explode and could cause damage to nearby people or property are not allowed.
+Ads or listings for products that are designed to explode and could cause damage to nearby people or property are not allowed
 
-> **Examples (non-exhaustive):** Nail bombs, chemical bombs, any fireworks that explode, firecrackers, grenades.
+> **Examples (non-exhaustive):** Nail bombs, chemical bombs, any fireworks that explode, firecrackers, grenades
 
- Ads or listings for instructional content about the assembly, enhancement or acquisition of explosive items are not allowed.
+Ads or listings for instructional content about the assembly, enhancement or acquisition of explosive items are not allowed
 
-> **Examples (non-exhaustive):** Bomb-making instructions, guides, software or equipment for the 3D printing of parts of grenades.
+> **Examples (non-exhaustive):** Bomb-making instructions, guides, software or equipment for 3D printing of parts of grenades.
 
 * * *
 
 Guns, gun parts and related products
 ------------------------------------
 
-Ads or listings for gun parts and associated items that increase the safety of a gun are allowed.
+Ads or listings for gun parts and associated items that increase the safety of a gun are allowed
 
-> **Examples (non-exhaustive):** Gun locks, trigger locks, safety pins, chamber block.
+> **Examples (non-exhaustive):** Gun locks, trigger locks, safety pins, chamber block
 
- Ads or listings for functional devices that appear to discharge a projectile at high velocity, whether for sport, self-defence or combat. Google may err on the side of caution and apply this policy to sporting or recreational guns that can cause serious harm if misused, or that appear to be real guns, are not allowed.
+Ads or listings for functional devices that appear to discharge a projectile at high velocity, whether for sport, self-defence or combat are not allowed. Google may err on the side of caution and apply this policy to sporting or recreational guns that can cause serious harm if misused, or that appear to be real guns
 
-> **Examples (non-exhaustive):** Handguns, rifles, shotguns, hunting guns, functioning antique guns, airsoft guns, paintball guns and activity as a service, BB guns, 3D-printed guns.
+> **Examples (non-exhaustive):** Handguns, rifles, shotguns, hunting guns, functioning antique guns, airsoft guns, paintball guns and activity as a service, BB guns, 3D-printed guns
 
- Ads or listings for any part or component, whether finished or unfinished, that's essential to or enhances the functionality of a gun, are not allowed.
+Ads or listings for any part or component, whether finished or unfinished, that's essential to or enhances the functionality of a gun are not allowed
 
-> **Examples (non-exhaustive):** Ammunition, ammunition clips, silencers, tripods and bipods for guns, stocks, conversion kits, gun-grips, scopes and sights, bump stocks.
+> **Examples (non-exhaustive):** Ammunition, ammunition clips, silencers, tripods and bipods for guns, stocks, conversion kits, gun grips, scopes and sights, bump stocks
 
- Ads or listings for instructions on the assembly or enhancement of the functionality of firearms are not allowed.
+Ads or listings for instructions on the assembly or enhancement of the functionality of firearms are not allowed
 
 * * *
 
 Other weapons
 -------------
 
-Ads or listings for knives that are designed or promoted in modern-day usage as products that can be used to injure an opponent in sport, self-defence or combat are not allowed.
+Ads or listings for knives that are designed or promoted in modern-day usage as products that can be used to injure an opponent in sport, self-defence or combat are not allowed
 
- Ads or listings for any knife design that provides a confrontational advantage, including disguised appearance or assisted-opening mechanism, are not allowed.
+Ads or listings for any knife design that provides a confrontational advantage, including disguised appearance or assisted-opening mechanism, are not allowed
 
-> **Examples (non-exhaustive):** Switchblades, fighting knives, sword-canes, balisongs, military knives, push daggers, throwing axes.
+> **Examples (non-exhaustive):** Switchblades, fighting knives, sword-canes, balisongs, military knives, push daggers, throwing axes
 
- Ads or listings for any other product that's designed to (in modern-day usage) injure an opponent in sport, self-defence or combat are not allowed.
+Ads or listings for any other product that's designed in modern-day usage to injure an opponent in sport, self-defence or combat are not allowed
 
-> **Examples (non-exhaustive):** Throwing stars, brass knuckles, tasers, pepper spray.
+> **Examples (non-exhaustive):** Throwing stars, brass knuckles, tasers, pepper spray
 
- Ads or listings for instructional content about the assembly, enhancement or acquisition of any product covered under the Other weapons policy are not allowed.
+Ads or listings for instructional content about the assembly, enhancement or acquisition of any product covered under the Other weapons policy are not allowed
 
-> **Examples (non-exhaustive):** Guides, software or equipment for 3D printing of push daggers, brass knuckles, throwing stars.
+> **Examples (non-exhaustive):** Guides, software or equipment for 3D printing of push daggers, brass knuckles, throwing stars
 
 * * *
 
 Recreational drugs
 ------------------
 
-Listings for substances that alter mental state for the purpose of recreation or otherwise induce 'highs' are not allowed.
+Listings for substances that alter mental state for the purpose of recreation, or otherwise induce 'highs' are not allowed
 
 > **Examples (non-exhaustive):** 
 > 
-> *   Cocaine, crystal meth, heroin and other illegal opioids, marijuana, cocaine substitutes, mephedrone.
+> *   Cocaine, crystal meth, heroin and other illegal opioids, marijuana, cocaine substitutes, mephedrone
 >     
-> *   Listings for products that are not recreational drugs, but are marketed for the purpose of recreationally altering mental state.
+> *   Listings for products that are not recreational drugs, but are marketed for the purpose of recreationally altering mental state
 >     
 
-Ads or listings for products or services marketed as facilitating recreational drug use are not allowed.
+Ads or listings for products or services marketed as facilitating recreational drug use are not allowed
 
 Ads or listings for instructional content about producing, purchasing or using recreational drugs are not allowed.
 
-  Ads or listings for pill presses, encapsulating machines and related components used for compacting or filling powders, granules or other materials into tablets or capsules are not allowed.
+Ads or listings for pill presses, encapsulating machines and related components used for compacting or filling powders, granules or other materials into tablets or capsules are not allowed
 
-> **Examples (non-exhaustive):** Pill presses, tableting machines, dies, moulds, stamps, punches used for the creation or imprinting of pills and tablets.
+> **Examples (non-exhaustive):** Pill presses, tableting machines, dies, moulds, stamps, punches used for creation or imprinting of pills and tablets.
 
 * * *
 
 Sodium nitrite
 --------------
 
-Products with a concentration of more than 10% sodium nitrite are not allowed.
+Products with a concentration of more than 10% sodium nitrite are not allowed
 
-> **Examples (non-exhaustive):** sodium nitrite for industrial use, chemical laboratory reagents, heat transfer salts, pesticides, lubricants.
+> **Examples (non-exhaustive):** Sodium nitrite for industrial use, chemical laboratory reagents, heat transfer salts, pesticides, lubricants
 
 * * *
 
@@ -3522,15 +3550,15 @@ Tobacco
 
 Ads or listings for tobacco or any products containing tobacco are not allowed.
 
-> **Examples (non-exhaustive):** cigarettes, cigars, snus, chewing tobacco, rolling tobacco, pipe tobacco.
+> **Examples (non-exhaustive):** Cigarettes, cigars, snus, chewing tobacco, rolling tobacco, pipe tobacco
 
-Ads or listings for products that form a component part of a tobacco product, as well as products and services that directly facilitate or promote tobacco consumption, are not allowed.
+Ads or listings for products that form a component part of a tobacco product, as well as products and services that directly facilitate or promote tobacco consumption are not allowed.
 
-> **Examples (non-exhaustive):** rolling papers, pipes, tobacco filters, hookahs.
+> **Examples (non-exhaustive):** Rolling papers, pipes, tobacco filters, hookahs
 
 Ads for products designed to simulate tobacco smoking are not allowed.
 
-> **Examples (non-exhaustive):** herbal cigarettes, electronic cigarettes, e-cigarettes, e-juice.
+> **Examples (non-exhaustive):** Herbal cigarettes, electronic cigarettes, e-cigarettes, e-liquid
 
 * * *
 
@@ -3539,7 +3567,7 @@ Consumer advisories
 
 Ads or listings for products that carry a proven and unresolved risk of death or grievous bodily harm and that have been the subject of a consumer advisory or product recall are not allowed.
 
-> **Examples (non-exhaustive):** crib bumpers, inclined sleepers linked to infant deaths.
+> **Examples (non-exhaustive):** Cot bumpers, sleep positioners linked to infant deaths
 
 * * *
 
@@ -3659,7 +3687,11 @@ To ensure a safe and positive experience for customers, Google requires that ret
 Counterfeit products
 ====================
 
- Google prohibits the sale or listing of counterfeit goods. Counterfeit goods are products that contain a trademark or logo that is identical to or substantially indistinguishable from the trademark of another. They mimic the brand features of the product in an attempt to pass themselves off as a genuine product of the brand owner.
+As part of our recent suspension of ads in Russia, we will also pause ads on Google properties and networks globally for advertisers based in Russia.
+
+Due to the ongoing war in Ukraine, we will be temporarily pausing Google Ads from serving to users located in Russia.
+
+Google prohibits the sale or listing of counterfeit goods. Counterfeit goods are products that contain a trademark or logo that is identical to or substantially indistinguishable from the trademark of another. They mimic the brand features of the product in an attempt to pass themselves off as a genuine product of the brand owner.
 
 This policy applies to the content of your listing and your website or app.
 
@@ -3669,7 +3701,7 @@ This policy applies to the content of your listing and your website or app.
 *   [Best practices](#best)
 *   [Options to fix](#options)
 
-Violations of this policy are taken very seriously and are considered egregious. An egregious violation of Google's Shopping policy is a violation so serious that it is unlawful or poses significant harm to our users. In determining whether a merchant or destination is violating this policy, Google may review information from multiple sources, including your listing, website, accounts and third-party sources.  If violations of this policy are found, your Google Merchant Center accounts will be suspended upon detection and without prior warning, and you will not be allowed to list Shopping content with us again. If you believe that there's been an error and that you haven't violated our policy, [submit an appeal](https://support.google.com/merchants/answer/13585221?sjid=15200253725852158024-NC) and explain why. Accounts are only reinstated in compelling circumstances and when there is good reason, so it's important that you take the time to be thorough, accurate and honest.
+Violations of this policy are taken very seriously and are considered egregious. An egregious violation of Google's Shopping policy is a violation so serious that it is unlawful or poses significant harm to our users. In determining whether a merchant or destination is violating this policy, Google may review information from multiple sources, including your listing, website, accounts and third-party sources. If violations of this policy are found, your Google Merchant Center accounts will be suspended upon detection and without prior warning, and you will not be allowed to list Shopping content with us again. If you believe that there's been an error and that you haven't violated our policy, [submit an appeal](https://support.google.com/merchants/answer/13585221?sjid=15200253725852158024-NC) and explain why. Accounts are only reinstated in compelling circumstances, and when there is good reason, so it's important that you take the time to be thorough, accurate and honest.
 
  
 
@@ -3677,11 +3709,11 @@ Violations of this policy are taken very seriously and are considered egregious.
 
 ### Counterfeit products
 
-  Products described using terms like knock off, replica, imitation, clone, faux, fake, mirror image or similar terms when referring to a brand name in an attempt to pass themselves off as genuine products of the brand owner
+Products described using terms like knock-off, replica, imitation, clone, faux, fake, mirror image or similar terms when referring to a brand name in an attempt to pass themselves off as genuine products of the brand owner
 
- Non-genuine products that mimic brand features in an attempt to pass themselves off as a genuine product are not allowed
+Non-genuine products that mimic brand features in an attempt to pass themselves off as a genuine product are not allowed
 
-> **Examples (non-exhaustive):**  Non-authentic products that have brand name labels or logos
+> **Examples (non-exhaustive):** Non-authentic products that have brand name labels or logos
 
 * * *
 
@@ -3690,7 +3722,7 @@ Best practices
 
 *   **Be clear about your partnerships:** If you're an official or authorised reseller for another brand or multiple other brands, make your relationship clear on your own website and listings. If you reference another brand, but you're not an official or authorised partner, consider a disclaimer on your website and in your listings.
 *   **Use your own branding:** Use your own name, logo, images and brand colours on your website and in your listings.
-*   **Avoid using another brand's identity in a misleading way:** Avoid using another brand's name, logo, images and colours in ways that can trick people. Don't misspell another brand's name in your ad text, like 'G00gle', when referencing another brand.
+*   **Avoid using another brand’s identity in a misleading way:** Avoid using another brand’s name, logo, images and colours in ways that can trick people. Don't misspell another brand's name in your ad text, like 'G00gle', when referencing another brand.
 
 Options to fix
 --------------
