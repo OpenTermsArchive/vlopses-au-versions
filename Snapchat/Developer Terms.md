@@ -1,5 +1,3 @@
-* * *
-
 Snap Developer Terms
 
 
