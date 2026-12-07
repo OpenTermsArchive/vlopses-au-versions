@@ -795,13 +795,13 @@ Repeated intellectual property infringement on Facebook
 
 Copy link
 
-What is Facebook repeat infringer policy?
+What happens if I repeatedly infringe?
+
+What is intellectual property?
 
 What happens to my Facebook account?
 
-What happens to my Facebook Page?
-
-How do I appeal a Facebook decision?
+What are Facebook feature limits?
 
 I have a different question
 
@@ -1506,6 +1506,14 @@ Facebook removed content as a result of my trademark report. What information is
 ============================================================================================================================
 
 Copy link
+
+What information is sent?
+
+What is a trademark report?
+
+How do I appeal removed content?
+
+I have a different question
 
 When we receive [trademark reports](https://www.facebook.com/help/191999230901156?helpref=faq_content) and remove the reported content, we typically provide the person who posted the content with the following information:
 
@@ -2561,11 +2569,13 @@ How do I contact Meta's Digital Millennium Copyright Act (DMCA) designated agent
 
 Copy link
 
-What is a DMCA claim?
+How do I contact Meta DMCA?
 
-How do I report copyright infringement?
+How do I send a DMCA claim?
 
-How do I contact Meta's DMCA agent?
+What is Meta's DMCA agent address?
+
+How do I submit a complete copyright claim?
 
 I have a different question
 
