@@ -399,14 +399,6 @@ How long does trademark protection last?
 
 Copy link
 
-What is trademark protection?
-
-How do I lose trademark rights?
-
-How long do trademark rights last?
-
-I have a different question
-
 Trademark rights may last indefinitely, but only if the trademark owner continues to use the trademark in commerce to identify their products or services. If a trademark owner stops using the trademark, or if it isn't used properly, they might lose their trademark rights.
 
 For trademarks that are registered with the United States Patent and Trademark Office (USPTO), registrations must be renewed periodically. For trademarks that are registered with the European Union Intellectual Property Office (EUIPO), registration lasts for ten years and may be renewed indefinitely. The laws in other jurisdictions may vary.
@@ -726,14 +718,6 @@ Content that I posted on Facebook was removed because it was reported for intell
 
 Copy link
 
-What is intellectual property infringement?
-
-How do I appeal content removal?
-
-What happens to removed content?
-
-I have a different question
-
 When we receive a report from a rights owner claiming that content you posted on Facebook infringes their intellectual property rights, we may need to promptly remove that content from Facebook without contacting you first.
 
 If we remove content that you posted because of an intellectual property report submitted through our online form, you'll receive a notification from Facebook that may include the name and email address of the rights owner who made the report and/or other details of the report. If you believe the content shouldn't have been removed, you can follow up with the rights owner directly to try to resolve the issue.
@@ -752,7 +736,7 @@ Related articles
 
 [What to do if Facebook didn't remove content you reported](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+[How to appeal a Facebook copyright content removal](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 [How to request a review of removed Facebook content](https://www.facebook.com/help/2090856331203011/?helpref=related_articles)
 
@@ -768,7 +752,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?
+[How to appeal a Facebook copyright content removal
 
 * * *](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
@@ -777,13 +761,6 @@ Related articles
 * * *](https://www.facebook.com/help/2090856331203011/?helpref=related_articles)
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
-
-Other ways to get help
-----------------------
-
-Chat with Meta AI support assistant
-
-Resolve issues, make changes and get support in real time
 
 - - -
 
@@ -958,13 +935,13 @@ About reports for infringement for someone else's IP on Facebook
 
 Copy link
 
-How do I report intellectual property?
+Report copyright infringement
 
-What is intellectual property?
+Report trademark infringement
 
-What is a copyright infringement?
+Who can report infringement?
 
-What is a trademark infringement?
+I am an authorised representative
 
 I have a different question
 
@@ -1084,13 +1061,13 @@ What to do before you report IP infringement on Facebook
 
 Copy link
 
-What is intellectual property?
-
-What is copyright infringement?
-
-What is trademark infringement?
+Report IP infringement
 
 What is fair use?
+
+What are report consequences?
+
+How to get legal advice?
 
 I have a different question
 
@@ -1443,11 +1420,13 @@ How to retract an intellectual property report on Facebook
 
 Copy link
 
-How do I withdraw an IP report?
+Retract intellectual property report
 
-How do I withdraw a copyright report?
+Restore reported content
 
-What happens after I withdraw a report?
+I reported content by mistake
+
+What happens after retraction?
 
 I have a different question
 
@@ -1938,11 +1917,13 @@ About how long copyright protection lasts
 
 Copy link
 
-What is copyright protection?
+When does copyright expire?
 
 What is the public domain?
 
-How long does copyright last?
+How do copyright terms vary?
+
+Can I use public domain works?
 
 I have a different question
 
@@ -2048,7 +2029,7 @@ Related articles
 
 [How do I report copyright infringement on Facebook?](https://www.facebook.com/help/325058084212425/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+[How to appeal a Facebook copyright content removal](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 [What information you need to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
 
@@ -2066,7 +2047,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/325058084212425/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?
+[How to appeal a Facebook copyright content removal
 
 * * *](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
@@ -2217,7 +2198,7 @@ Related articles
 
 [How do I report copyright infringement on Facebook?](https://www.facebook.com/help/325058084212425/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+[How to appeal a Facebook copyright content removal](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 [Repeated intellectual property infringement on Facebook](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
@@ -2233,7 +2214,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/325058084212425/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?
+[How to appeal a Facebook copyright content removal
 
 * * *](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
@@ -2260,13 +2241,13 @@ What to do if your Facebook video was removed immediately
 
 Copy link
 
-What happens if my video is removed?
+My Facebook video was removed
 
-What is Facebook copyright content?
+I didn't get removal email
 
-How do I check my email settings?
+Confirm rights to copyrighted content
 
-How do I check my notification settings?
+Appeal a Facebook video removal
 
 I have a different question
 
@@ -2354,14 +2335,6 @@ Facebook Lite App Help
 
 More
 
-What happens to removed content?
-
-How do I appeal content removal?
-
-What is intellectual property infringement?
-
-I have a different question
-
 When we receive a report from a rights owner claiming that content you posted on Facebook infringes their intellectual property rights, we may need to promptly remove that content from Facebook without contacting you first.
 
 Who is notified when Facebook removes content after an intellectual property report
@@ -2389,7 +2362,7 @@ Related articles
 
 [Content that I posted on Facebook was removed because it was reported for intellectual property infringement. What are my next steps?](https://www.facebook.com/help/1900735080058381/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+[How to appeal a Facebook copyright content removal](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
@@ -2407,7 +2380,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/1900735080058381/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?
+[How to appeal a Facebook copyright content removal
 
 * * *](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
@@ -2530,7 +2503,7 @@ Related articles
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+[How to appeal a Facebook copyright content removal](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 Related articles
 
@@ -2550,7 +2523,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+[How to appeal a Facebook copyright content removal](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -2743,7 +2716,7 @@ Related articles
 
 [Facebook removed content as a result of my trademark report. What information is sent to the person who posted that content?](https://www.facebook.com/help/509605252475371/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+[How to appeal a Facebook copyright content removal](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
 [What happens when you submit a copyright report to Meta](https://www.facebook.com/help/364993690187480/?helpref=related_articles)
 
@@ -2757,7 +2730,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/509605252475371/?helpref=related_articles)
 
-[How do I appeal the removal of content on Facebook for copyright reasons?
+[How to appeal a Facebook copyright content removal
 
 * * *](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
 
