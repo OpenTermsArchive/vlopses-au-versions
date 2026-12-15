@@ -2,310 +2,371 @@ Other regions
 
 Terms of Service
 
-(If you are not in the US, EEA, the United Kingdom, Switzerland or India)
+These Terms of Service go into effect on January 14, 2027. To view the current terms, please click [here](https://www.tiktok.com/legal/terms-of-service-row-archive).
 
-_Last updated: 1 December 2025_
+**(If you do not live or have your principal place of business in the US, EEA, the United Kingdom, Switzerland or India)**
 
-  
+**Published Date: 15 December 2026**  
+**Effective Date: 14 January 2027**
 
-General Terms – All Users
+Welcome to TikTok.
 
-**1\. Your Relationship With Us**
+These Terms of Service, [Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview), and the other additional terms and policies which may apply to you (see Section 3) (these "**Terms**") contain the agreement between you and TikTok in respect of the Platform (defined below). Please read them carefully. Please also read our [Privacy Policy](https://www.tiktok.com/legal/privacy-policy).
+
+You enter a contract with us when you accept these Terms or otherwise use the Platform.
+
+While we encourage you to read these Terms in full, we have provided "In short" summaries after key sections for your convenience.
+
+If you access or use the Platform on behalf of a business or entity, then (a) "you" and "your" refer to both you and that business or entity, (b) you confirm you have the authority to bind that business or entity to these Terms, and (c) you and that business or entity are responsible for the access or use of the account by others affiliated with your business or entity.
+
+**_In short: This is a contract between you and TikTok. You should read it and any other terms that apply to you._**
+
+**1\. Who your contract is with**
 ---------------------------------
 
-Welcome to TikTok (the “**Platform**”), which is provided by TikTok Pte. Ltd. or one of its affiliates (“**TikTok**”, “**we**” or “**us**”).
+Your contract is with **TikTok Pte. Ltd.**, registered in Singapore with its registered office at 1 Raffles Quay, #26-10, South Tower, Singapore 048583.
 
-You are reading the terms of service (the “**Terms**”), which govern the relationship and serve as an agreement between you and us and set forth the terms and conditions by which you may access and use the Platform and our related websites, services, applications, products and content (collectively, the “**Services**”). Our Services are provided for private, non-commercial use. For purposes of these Terms, “**you**” and “**your**” means you as the user of the Services.
+We and the companies affiliated with us (such as TikTok Technology Limited and TikTok Information Technologies UK Limited) ("**Affiliates**"), as well as TikTok USDS Joint Venture LLC ("**TikTok USDS**"), operate the Platform around the world.
 
-The Terms form a legally binding agreement between you and us. Please take the time to read them carefully.
+**_In short: Your contract is with TikTok Pte. Ltd. If we say "TikTok", "we" or "us" in these Terms, we mean that company unless we say otherwise._**
 
-**2\. Accepting the Terms**
----------------------------
+**2\. The services covered by these Terms**
+-------------------------------------------
 
-By accessing or using our Services, you confirm that you can form a binding contract with TikTok, that you accept these Terms and that you agree to comply with them. Your access to and use of our Services is also subject to our [Privacy Policy](https://www.tiktok.com/legal/privacy-policy?lang=en#privacy-row) and [Community Guidelines](https://www.tiktok.com/community-guidelines?lang=en), the terms of which can be found directly on the Platform, or where the Platform is made available for download, on your mobile device’s applicable app store, and are incorporated herein by reference. By using the Services, you consent to the terms of the Privacy Policy.
+These Terms apply to your use of TikTok's apps, websites, software and related services ("**Platform**"). You must comply with these Terms and not try to circumvent them.
 
-If you access or use the Services from within a jurisdiction for which there are separate supplemental terms, you also hereby agree to the supplemental terms applicable to users in each jurisdiction as outlined below, and in the event of a conflict between the provisions of the [Supplemental Terms – Jurisdiction-Specific](#supplemental-jurisdiction) that are relevant to your jurisdiction from which you access or use the Services, and the rest of these Terms, the relevant jurisdictions’ [Supplemental Terms – Jurisdiction-Specific](#supplemental-jurisdiction) will supersede and control. If you do not agree to these Terms, you must not access or use our Services. 
+Your use of TikTok's Commercial Products (defined in the Commercial Terms of Service) is governed by the separate [Commercial Terms of Service](https://ads.tiktok.com/i18n/official/policy/commercial-terms-of-service).
 
-If you are accessing or using the Services on behalf of a business or entity, then (a) “you” and “your” includes you and that business or entity, (b) you represent and warrant that you are an authorized representative of the business or entity with the authority to bind the entity to these Terms, and that you agree to these Terms on the entity’s behalf, and (c) your business or entity is legally and financially responsible for your access or use of the Services as well as for the access or use of your account by others affiliated with your entity, including any employees, agents or contractors.
+**_In short: These Terms apply to your use of the Platform (except Commercial Products), however you access it._**
 
-You can accept the Terms by accessing or using our Services. You understand and agree that we will treat your access or use of the Services as acceptance of the Terms from that point onwards.
+**3\. Additional terms that apply if you use certain features**
+---------------------------------------------------------------
 
-You should print off or save a local copy of the Terms for your records.
+Some products, features, or uses of the Platform are subject to additional terms or policies. Where they apply, they form part of these Terms and you must comply with them and not circumvent them. For example:
 
-**3\. Changes to the Terms**
-----------------------------
+*   [Branded Content Policy](https://www.tiktok.com/legal/bc-policy): This applies when you post content on the Platform promoting a third party brand or its products or services in exchange for payment or any other incentives.
+*   [Commercial Music Library Terms](https://www.tiktok.com/legal/commercial-music-library-user-terms): These apply if you are a commercial entity or you post content on the Platform that includes music from the Commercial Music Library.
+*   [Creator Terms:](https://www.tiktok.com/legal/creator-terms-of-service) These terms apply when you use certain features and tools, as well as when you participate in programs, services, events, campaigns and activities, that are intended to incentivize, promote, or support content creators on the Platform.
+*   [Intellectual Property Policy](https://www.tiktok.com/legal/copyright-policy): This applies to content on the Platform protected by intellectual property rights.
+*   [Music Terms](https://www.tiktok.com/legal/music-terms): These apply when you post content on the Platform that includes music from the TikTok music library or your personal device.
+*   [Rewards Policy](https://www.tiktok.com/legal/page/global/rewards-policy-row/en): This governs the receipt of rewards from TikTok.
+*   [Subscription Terms](https://www.tiktok.com/legal/page/global/tiktok-subscription-terms-of-sale-eea-row/en): This governs certain subscription services available through the Platform.
+*   [Virtual Items Policy](https://www.tiktok.com/legal/virtual-items-us): This governs the purchase and use of virtual items which allow you to show your appreciation of content, or activate or access features on the Platform.
 
-We amend these Terms from time to time, for instance when we update the functionality of our Services, when we combine multiple apps or services operated by us or our affiliates into a single combined service or app, or when there are regulatory changes. We will use commercially reasonable efforts to generally notify all users of any material changes to these Terms, such as through a notice on our Platform, however, you should look at the Terms regularly to check for such changes. We will also update the “Last Updated” date at the top of these Terms, which reflect the effective date of such Terms. Your continued access or use of the Services after the date of the new Terms constitutes your acceptance of the new Terms. If you do not agree to the new Terms, you must stop accessing or using the Services.
+If something in the terms or policies conflicts with what is in these Terms, those additional terms or policies apply.
 
-**4\. Your Account with Us**
-----------------------------
+**_In short: There are some additional terms and policies that apply depending on how you use the Platform._**
 
-To access or use some of our Services, you must create an account with us. When you create this account, you must provide accurate and up-to-date information. It is important that you maintain and promptly update your details and any other information you provide to us, to keep such information current and complete.
+**4\. Using the Platform overview**
+-----------------------------------
 
-It is important that you keep your account password confidential and that you do not disclose it to any third party. If you know or suspect that any third party knows your password or has accessed your account, you must notify us immediately at: [https://www.tiktok.com/legal/report/feedback](https://www.tiktok.com/legal/report/feedback).
+### **4.1 Our Platform and business model**
 
-You agree that you are solely responsible (to us and to others) for the activity that occurs under your account.
+The Platform allows you and others to create, view and share content, and interact with others.
 
-We reserve the right to disable your user account at any time, including if you have failed to comply with any of the provisions of these Terms, or if activities occur on your account which, in our sole discretion, would or might cause damage to or impair the Services or infringe or violate any third party rights, or violate any applicable laws or regulations.
+We personalize parts of your experience on and off the Platform, such as the "For You" feed, ads and sponsored content. The "For You" feed uses a recommendation system to allow you to discover a breadth of content, creators and topics that are likely to be interesting for you. In deciding what gets recommended, the system takes into account factors such as likes, shares, comments, searches, diversity of content, popularity of content, device and account settings, location information and language preference. Where available, you can instead choose to receive certain content that is not personalized to you.
 
-If you no longer want to use our Services again, and would like your account deleted, contact us at: [https://www.tiktok.com/legal/report/feedback](https://www.tiktok.com/legal/report/feedback). We will provide you with further assistance and guide you through the process. Once you choose to delete your account, you will not be able to reactivate your account or retrieve any of the content or information you have added.
+We charge you for some features of the Platform, for example, if you buy virtual coins (see our [Virtual Items Policy](https://www.tiktok.com/legal/virtual-items-us)). However, you don't have to use these features and any costs will be made clear to you before you are charged anything.
 
-**5\. Your Access to and Use of Our Services**
+We want the Platform to be a safe place, so people can be who they are and have fun. We work with our Affiliates, TikTok USDS, service providers and business partners, to use a mix of technology (including through automated means), human moderation, and reports from users to identify breaches of and enforce these Terms, and take action to protect our users.
+
+**_In short: You can create, share, and interact with content on the Platform. We personalize parts of your experience on and off the Platform for you. We want the Platform to be a safe place and use a range of tools to enforce these Terms._**
+
+### **4.2 Account details**
+
+You can use some basic features of the Platform without an account. In that case, these Terms still apply and we will still process your information in accordance with our Privacy Policy.
+
+To access the full functionality of the Platform, you must create an account. We may offer different types of accounts.
+
+When you create an account:
+
+*   you must provide accurate and up-to-date information about yourself (such as your date of birth);
+*   your account, content and Platform settings may sync across the Platform. For example, when you create an account via TikTok, you may access other TikTok apps available in your country using that account; and
+*   you agree to maintain and promptly update your details if they change.
+
+You must take reasonable steps to keep your account password secure and must not disclose it to any third party. If you know or suspect that any third party knows your password or has accessed your account, please let us know **[here](https://www.tiktok.com/legal/report/feedback?lang=en)**.
+
+**_In short: Your account is important. Keep it secure and up to date. When you create an account in one TikTok app, you may be able to use the same account to access other TikTok apps in your country._**
+
+### **4.3 Minimum age**
+
+You can only use the Platform if you are at least 13 years or older with additional limits as stated here.
+
+We monitor for underage and minor use and will terminate your account or remove your access to certain features if we believe that you do not meet the [minimum age requirements](https://www.tiktok.com/legal/minimum-age-requirements). You can appeal our decision if you disagree with it.
+
+**_In short: You need to be 13 or over to use our Platform, and older for certain features. In some jurisdictions, the minimum age may be higher._**
+
+### **4.4 What you cannot do on the Platform**
+
+Our [Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview) apply to everyone and to all content on the Platform. You must not create, post, share, input, generate, link to or otherwise interact with content in a way which breaches these Terms, including our [Community Guidelines](https://www.tiktok.com/safety/en/policies-and-engagement/overview).
+
+You also must not use the Platform to:
+
+*   break any laws that apply to you or to us, including laws about bribery, money laundering, terrorism financing, trade controls, and sanctions;
+*   deal with any technology, software, goods, or other items in any way (such as by selling, buying, transferring, exporting, storing, transporting, or financing them):
+
+*   to any country or territory where doing so would break export control or sanctions laws of the United States, United Kingdom, European Union, Singapore, or any other relevant jurisdiction;
+*   to any country or territory under broad government sanctions — currently including Cuba, Iran, North Korea, and certain parts of Ukraine (Crimea, the Donetsk People's Republic, the Luhansk People's Republic, and occupied parts of Kherson and Zaporizhzhia) (each a "**Sanctioned Territory**");
+*   to anyone on a government sanctions list, including the United Nations Security Council Consolidated Sanctions List, the EU Consolidated Financial Sanctions List, the U.S. Treasury Department's Office of Foreign Assets Control List of Specially Designated Nationals and Blocked Persons, and the U.S. Department of Commerce Denied Person's List, Military End-User List, or Entity List ("**Sanctioned Party Lists**"); or
+*   to help make any weapons, including chemical, biological, or nuclear weapons, or anything used to deliver them;
+
+*   scrape or crawl data or content from the Platform — whether by hand or using automated tools like bots — unless we have provided or approved that method in writing;
+*   use or try to use someone else's account without their permission;
+*   send appeals, reports, notices, or complaints with no real basis;
+*   use TikTok Content (see Section 4.8), other user's content, or generative AI-enabled features for commercial purposes, unless we or the relevant user have given permission (including through account settings);
+*   post, live stream, input, generate, or share any content on the Platform that is otherwise harmful.
+
+You also confirm that you are not:
+
+*   located in, set up under the laws of, or normally living in a Sanctioned Territory;
+*   listed on any Sanctioned Party Lists; or
+*   if you are a business or organization, not 50% or more owned or controlled by, or acting on behalf of, anyone on any Sanctioned Party Lists, and that your officers, directors, controlling shareholders, employees, and agents are not on any Sanctioned Party Lists.
+
+You can report suspected illegal content or content which otherwise breaches these Terms through the reporting functionalities provided on the Platform or [here](https://www.tiktok.com/legal/report/feedback?lang=en).
+
+**_In short: Enjoy using our Platform but, for the benefit of all our users, there are rules you need to follow. If you see something that should not be on our Platform, please tell us._**
+
+### **4.5 Your content**
+
+It is important you understand what happens to the content you create, input, generate, post, or share on the Platform:
+
+*   You are responsible for the content you make available on the Platform and you should have all the rights needed to create, input, generate, post or share it.
+*   Content you create, input, generate, post, or share via on TikTok service may be automatically shared across the Platform.
+*   We review content both proactively and reactively. For example, we have systems to detect content that breaches our rules. To do this, we use a combination of technology and human moderators.
+*   We may restrict access to or remove any content, including yours, for any reason, if (i) it breaches these Terms; (ii) it causes harm to us, Affiliates, TikTok USDS, other users or third parties; or (iii) we are required to do so to comply with a legal requirement or order. Our Community Guidelines set out how content might be removed or restricted on the Platform.
+*   You are free to remove your content from the Platform at any time.
+*   If other users of the Platform have used your content to create new content (e.g. by using Duet, Stitch or generative AI-enabled features), that new content may, depending on the feature used, stay on the Platform even if you delete your content or your account. Similarly, if they have shared your content on third party services, your content may stay on the third party services after you delete your content or account on the Platform.
+*   You can restrict how other users interact with and use your content in your Platform settings. You should check these settings before you post content on the Platform.
+
+**_In short: We want the Platform to be a safe place and use a range of tools to enforce these Terms._**
+
+### **4.6 Posting Branded Content**
+
+If you post content on the Platform promoting or reviewing a third party brand, product or service in exchange for payment or any other incentive, you must comply with the [Branded Content Policy](https://www.tiktok.com/legal/bc-policy), unless you are using one of TikTok's paid ad services (e.g. Promote or TikTok Ads Manager). You must use appropriate disclosures, including any functionality we provide, to ensure that any posts, for example, sponsored posts, are clear.
+
+**_In short: Where you post about a brand, product or service in return for any payment or other incentive, you should follow our Branded Content Policy and include any necessary disclosures, so your relationship is clear._**
+
+### **4.7 Respecting intellectual property rights**
+
+We respect copyright and other intellectual property rights. Please read our [Intellectual Property Policy](https://www.tiktok.com/legal/copyright-policy).
+
+You can report suspected infringements of intellectual property rights on the Platform here:
+
+*   Copyright: [https://www.tiktok.com/legal/report/Copyright](https://www.tiktok.com/legal/report/Copyright)
+*   Trademark: [https://www.tiktok.com/legal/report/Trademark](https://www.tiktok.com/legal/report/Trademark)
+
+**_In short: Please read our Intellectual Property Policy and follow those additional rules._**
+
+### **4.8 Ownership of content and grant of licenses**
+
+We don’t own your content. If you are the owner of the intellectual property rights in the content you create, input, generate or share on the Platform, nothing in these Terms changes that.
+
+To provide the Platform, we need certain rights from you (called a license). The details of these licenses are set out below.
+
+By creating, posting, inputting, generating, or otherwise making content available on the Platform, you grant TikTok, our Affiliates, TikTok USDS, service providers and business partners a license to use your content, which is:
+
+*   non-exclusive, irrevocable, and royalty-free (you retain the rights to use your content elsewhere, although we don't owe you any payments for sharing your content with us),
+*   assignable, sub-licensable, and transferable (so we can work with service providers and business partners to help distribute your content); and
+*   worldwide (so we can show your content to a global audience).
+
+This license to use your content allows TikTok, our Affiliates, TikTok USDS, service providers and business partners to access, reproduce, distribute, share, download, adapt or make derivative works, perform and communicate your content to the public, for the purposes of operating, improving and providing the Platform and developing new technologies (including training, testing, and improving our AI products, machine learning models and algorithms) and services, subject to your Platform settings.
+
+If you send us comments, ideas or feedback, you agree we may use them to operate, develop, improve and provide the Platform without paying you or giving you anything in return.
+
+We may make certain content available on the Platform for you to use ("**TikTok Content**"). We, or the rights holders of such content that let us provide it to you, retain all rights in and to the TikTok Content.
+
+**_In short: When you post content to the Platform, it remains yours. But we can use your content to provide the Platform, and if you choose to make it available to others, we can show it to other users. Those other users may be able to reuse it too. That is what our Platform is all about. If you later take it down, copies of it made by others may stay on the Platform._**
+
+### **4.9 Generative AI-enabled features**
+
+We may provide and make available to you generative AI-enabled features for you to provide prompts, questions, files, and other types of information ("**Input**") for the purposes of generating responses, including text, images and/or videos ("**Output**").
+
+Output is provided "as is" and is made available to you without any representations or warranties of any kind. You are responsible for your Inputs and Outputs, and for all consequences resulting from them. Due to the nature of generative AI, Outputs may not be unique to a specific user. You understand that no agreement between you and us can be created or modified by any Output, and you agree not to:
+
+*   Provide, create, input, generate, or otherwise use or help anyone use, generative AI-enabled features, Inputs or Outputs, in a way that breaches these Terms, or other conditions or policies, or any applicable laws, or that infringes our rights, or the rights of our users, or any third party;
+*   Use generative AI-enabled features via any automated system or software, including automated “bots," unless otherwise authorized;
+*   Represent, imply or otherwise create an impression that your Output is human-generated or otherwise generated without the use of AI, including by removing, obscuring, or altering any watermarks, content-authenticating metadata, or other marking or disclosure applied to or associated with your Output;
+*   Provide, create, or otherwise use Input or Output in a fraudulent manner or to deceive, mislead or impersonate others; or
+*   Interfere with, disable, or circumvent any restrictions, filters, controls or safety measures on our Platform, including our generative AI-enabled features.
+
+**_In short: You are responsible for your Inputs and your Outputs and anything you create using them. You must always follow our rules when using these features._**
+
+**5\. Exclusion of warranties; Limitation of liability**
+--------------------------------------------------------
+
+**These Terms do not take away any rights that the law gives you as a consumer. We do not limit or exclude our responsibility to you in any way that the law does not allow.**
+
+**We give you the Platform as it is. That means we, our Affiliates, service providers, and business partners do not make any promises or guarantees about how the Platform works, including its AI features, except where the law says we must.**
+
+**In particular, we do not promise that:**
+
+*   **The Platform will be high quality, suitable for your needs, or work as described;**
+*   **Your use of the Platform will meet your requirements;**
+*   **The Platform will always be available, work on time, or be free from errors, delays, or problems; or**
+*   **Any bugs or issues in the Platform's software will be fixed.**
+
+**We are not responsible for what other people do or how they behave, whether it happens on or off the Platform.**
+
+**We are not responsible for anything that users or others create, input, generate, post, or share on the Platform, even if it is offensive, inappropriate, or illegal. What other people post does not reflect our views or values, and we do not approve or stand behind it. We have no obligation to review or edit what others post, regardless of whether it includes TikTok Content.**
+
+**On top of everything above, and to the fullest extent the law allows: We, our Affiliates, service providers and business partners make no promises or guarantees about our generative AI features or the Output they produce. You use these features and any Output at your own risk, and you are responsible for any consequences. We do not stand behind or approve anything in the Output, and it does not reflect our views. It is up to you to check and decide how to use any Output. You should not treat Output as fact, or use it as a replacement for professional advice, including on topics like health, money, or legal matters. Because of how generative AI works, Output may be wrong, incomplete, misleading, offensive, inappropriate, illegal, or not suitable for what you need. By using these features, you accept this risk.**
+
+**Unless the law says otherwise, we are not responsible for any loss or harm you experience because of:**
+
+*   **_You trusting or relying on any advertising on the Platform, or any dealings you have with advertisers or sponsors who advertise on the Platform,_**
+*   **_Any changes we make to the Platform, or if the Platform (or any of its features) is temporarily or permanently unavailable,_**
+*   **_You not keeping your password or account details safe,_**
+*   **_Errors or mistakes on the Platform, including Output that is wrong, incomplete, misleading, offensive, inappropriate, illegal, or not right for what you need,_**
+*   **_Any content or data that is lost, deleted, or damaged while using the Platform,_**
+*   **_You giving us wrong or incomplete account information,_**
+*   **_Any injury or damage to property that happens because of your use of the Platform,_**
+*   **_Anything you do or don't do based on Output,_**
+*   **_Someone else accessing or using the Platform without permission,_**
+*   **_Any viruses or harmful software sent through the Platform by someone else,_**
+*   **_Any content on the Platform, whether posted by a user or by us, including how you use that content,_**
+*   **_Content being removed or made unavailable, including because we are enforcing our rules or following a court order, or_**
+*   **_Your account being suspended or terminated, or our relationship with you coming to an end._**
+
+**As far as the law allows, our responsibility — and that of our Affiliates, service providers, business partners, their affiliates, and each of our and their officers, directors, employees, agents, and advisors — is limited as follows. None of us will be responsible to you under these Terms (whether based on tort, breach of contract, or any other legal basis) for any losses that are indirect, or that neither of us could have reasonably expected when you agreed to these Terms. This includes (but is not limited to) punitive, consequential, incidental, exemplary, or special damages or losses, as well as lost profits (whether direct or indirect), damage to your reputation, loss of business value or goodwill, missed opportunities, lost expected savings, or loss or damage to your data — even if we were told these losses might happen. The most we (including our Affiliates, service providers, business partners, their affiliates, and each of our and their officers, directors, employees, agents, and advisors) will ever owe you in total for anything related to these Terms or your use of the Platform is the greater of US$100 or the total amount you have paid us in the 12 months before the claim arose.**
+
+**Third-party applications and services.** You can use apps and services made by third parties that work with the Platform. For example, you might log in to the Platform using a single sign-on tool, or share content on other social media platforms. The Platform may also use third-party services, including software and products, to power its generative AI features.
+
+When you use these third-party apps and services, their own terms and privacy policies apply — not ours. We do not make any promises about how well they work, how safe they are, or how reliable they are.
+
+**_In short: We always try to give you a great and safe experience, but the Platform is provided "as is." We cannot promise that everything on the Platform, including Output or anything that connects to it, will be safe or follow our rules. By using the Platform, you accept that our responsibility to you is limited as far as the law allows._**
+
+**6\. Restricting, suspending or ending the relationship**
+----------------------------------------------------------
+
+### **6.1 Your rights**
+
+You may end your relationship with TikTok at any time by deleting your account or stopping your use of the Platform. Instructions are in our [Help Center](https://support.tiktok.com/en/account-and-privacy/deleting-an-account/deleting-an-account).
+
+If you delete your account or stop using the Platform, these Terms will come to an end — but some parts will continue to apply, as set out in Section 10.6 (Survival).
+
+**_In short: We want you to stay, but you can go whenever you want if you delete your account and stop using the Platform. If our relationship ends, some obligations under these Terms will survive._**
+
+### **6.2 TikTok’s rights**
+
+We can suspend or terminate your account, or limit or restrict your access to features of the Platform, at any time and without prior notice to you, if:
+
+*   we believe you breach or you are about to breach these Terms;
+*   the law requires us to do so; or
+*   we need to deal with a technical, safety, or security issue.
+
+If we have already suspended or terminated your account and you return to the Platform (for example, by creating a new account), we can suspend or terminate that account too.
+
+If you disagree with our decision to suspend or terminate your account, or to restrict your access to features of the Platform, you can appeal [here](https://support.tiktok.com/en/safety-hc/account-and-user-safety/content-violations-and-bans).
+
+If we terminate your account, these Terms will come to an end — but some parts will continue to apply, as set out in Section 10.6 (Survival).
+
+**_In short: We have rules you must follow. If you break them, we can take action against you which may include terminating your account._**
+
+**7\. Changes to these Terms or the Platform**
 ----------------------------------------------
 
-Your access to and use of the Services is subject to these Terms and all applicable laws and regulations. You may not:
+We may make changes to these Terms or the Platform from time to time.
 
-*   access or use the Services if you are not fully able and legally competent to agree to these Terms;
-*   make unauthorised copies, modify, adapt, translate, reverse engineer, disassemble, decompile or create any derivative works of the Services or any content included therein, including any files, tables or documentation (or any portion thereof) or determine or attempt to determine any source code, algorithms, methods or techniques embodied by the Services or any derivative works thereof;
-*   distribute, license, transfer, or sell, in whole or in part, any of the Services or any derivative works thereof;
-*   market, rent or lease the Services for a fee or charge, or use the Services to advertise or perform any commercial solicitation;
-*   use the Services, without our express written consent, for any commercial or unauthorized purpose, including communicating or facilitating any commercial advertisement or solicitation or spamming;
-*   interfere with or attempt to interfere with the proper working of the Services, disrupt our website or any networks connected to the Services, or bypass any measures we may use to prevent or restrict access to the Services;
-*   incorporate the Services or any portion thereof into any other program or product. In such case, we reserve the right to refuse service, terminate accounts or limit access to the Services in our sole discretion;
-*   use automated scripts to collect information from or otherwise interact with the Services;
-*   impersonate any person or entity, or falsely state or otherwise misrepresent you or your affiliation with any person or entity, including giving the impression that any content you upload, post, transmit, distribute or otherwise make available emanates from the Services;
-*   intimidate or harass another, or promote sexually explicit material, violence or discrimination based on race, sex, religion, nationality, disability, sexual orientation or age;
-*   use or attempt to use another’s account, service or system without authorisation from TikTok, or create a false identity on the Services;
-*   use the Services in a manner that may create a conflict of interest or undermine the purposes of the Services, such as trading reviews with other users or writing or soliciting fake reviews;
-*   use the Services to upload, transmit, distribute, store or otherwise make available in any way: files that contain viruses, trojans, worms, logic bombs or other material that is malicious or technologically harmful; any unsolicited or unauthorised advertising, solicitations, promotional materials, “junk mail,” “spam,” “chain letters,” “pyramid schemes,” or any other prohibited form of solicitation; any private information of any third party, including addresses, phone numbers, email addresses, number and feature in the personal identity document (e.g., National Insurance numbers, passport numbers) or credit card numbers; any material which does or may infringe any copyright, trade mark or other intellectual property or privacy rights of any other person; any material which is defamatory of any person, obscene, offensive, pornographic, hateful or inflammatory; any material that would constitute, encourage or provide instructions for a criminal offence, dangerous activities or self-harm; any material that is deliberately designed to provoke or antagonise people, especially trolling and bullying, or is intended to harass, harm, hurt, scare, distress, embarrass or upset people; any material that contains a threat of any kind, including threats of physical violence; any material that is racist or discriminatory, including discrimination on the basis of someone’s race, religion, age, gender, disability or sexuality;
+Unless the law says otherwise, we will let you know about any important changes to these Terms and give you a chance to review them before they take effect. If we need to make urgent changes for security, safety, legal, or regulatory reasons, we may not be able to tell you in advance, but we will let you know as soon as we can.
 
-*   any answers, responses, comments, opinions, analysis or recommendations that you are not properly licensed or otherwise qualified to provide; or
-*   material that, in the sole judgment of TikTok, is objectionable or which restricts or inhibits any other person from using the Services, or which may expose TikTok, the Services or its users to any harm or liability of any type.
+You agree to check these Terms regularly so you stay up to date, and to review them whenever we tell you they have been updated. If you keep using the Platform after updated Terms take effect, you agree to the updated Terms.
 
-In addition to the above, your access to and use of the Services must, at all times, be compliant with our Community Guidelines.
-
-We reserve the right, at any time and without prior notice, to remove or disable access to content at our discretion for any reason or no reason. Some of the reasons we may remove or disable access to content may include finding the content objectionable, in violation of these Terms or our Community Guidelines, or otherwise harmful to the Services or our users. Our automated systems analyze your content to provide you personally relevant product features, such as customized search results, tailored advertising, and spam and malware detection. This analysis occurs as the content is sent, received, and when it is stored.
-
-**6\. Intellectual Property Rights**
-------------------------------------
-
-We respect intellectual property rights and ask you to do the same. As a condition of your access to and use of the Services, you agree not to use the Services to infringe on any intellectual property rights. We reserve the right, with or without notice, at any time and in our sole discretion to block access to and/or terminate the accounts of any user who infringes or is alleged to infringe any copyrights or other intellectual property rights.
-
-**7\. Content**
----------------
-
-### **A. TikTok Content**
-
-As between you and TikTok, all content, software, images, text, graphics, illustrations, logos, patents, trademarks, service marks, copyrights, photographs, audio, videos, music on and “look and feel” of the Services, and all intellectual property rights related thereto (the “**TikTok Content**”), are either owned or licensed by TikTok, it being understood that you or your licensors will own any User Content (as defined below) you upload or transmit through the Services. Use of the TikTok Content or materials on the Services for any purpose not expressly permitted by these Terms is strictly prohibited. Such content may not be downloaded, copied, reproduced, distributed, transmitted, broadcast, displayed, sold, licensed or otherwise exploited for any purpose whatsoever without our or, where applicable, our licensors’ prior written consent. We and our licensors reserve all rights not expressly granted in and to their content.
-
-You acknowledge and agree that we may generate revenues, increase goodwill or otherwise increase our value from your use of the Services, including, by way of example and not limitation, through the sale of advertising, sponsorships, promotions, usage data and Gifts (as defined and further explained in the “[Virtual Items Policy](https://www.tiktok.com/legal/virtual-items?lang=en#virtual-items-row)”), and except as specifically permitted by us in these Terms or in another agreement you enter into with us, you will have no right to share in any such revenue, goodwill or value whatsoever. You further acknowledge that, except as specifically permitted by us in these Terms or in another agreement you enter into with us, you (i) have no right to receive any income or other consideration from any User Content (defined below) or your use of any musical works, sound recordings or audiovisual clips made available to you on or through the Services, including in any User Content created by you, and (ii) are prohibited from exercising any rights to monetize or obtain consideration from any User Content within the Services or on any third party service (e.g., you cannot claim User Content that has been uploaded to a social media platform such as YouTube for monetization).
-
-Subject to the terms and conditions of the Terms, you are hereby granted a non-exclusive, limited, non-transferable, non-sublicensable, revocable, worldwide license to access and use the Services, including to download the Platform on a permitted device, and to access the TikTok Content solely for your personal, non-commercial use through your use of the Services and solely in compliance with these Terms. TikTok reserves all rights not expressly granted herein in the Services and the TikTok Content. You acknowledge and agree that TikTok may terminate this license at any time for any reason or no reason.
-
-NO RIGHTS ARE LICENSED WITH RESPECT TO SOUND RECORDINGS AND THE MUSICAL WORKS EMBODIED THEREIN THAT ARE MADE AVAILABLE FROM OR THROUGH THE SERVICE.
-
-You acknowledge and agree that when you view content provided by others on the Services, you are doing so at your own risk. The content on our Services is provided for general information only. It is not intended to amount to advice on which you should rely. You must obtain professional or specialist advice before taking, or refraining from, any action on the basis of the content on our Services.
-
-We make no representations, warranties or guarantees, whether express or implied, that any TikTok Content (including User Content) is accurate, complete or up to date. Where our Services contain links to other sites and resources provided by third parties, these links are provided for your information only. We have no control over the contents of those sites or resources. Such links should not be interpreted as approval by us of those linked websites or information you may obtain from them. You acknowledge that we have no obligation to pre-screen, monitor, review, or edit any content posted by you and other users on the Services (including User Content).
-
-### **B. User-Generated Content**
-
-Users of the Services may be permitted to upload, post or transmit (such as via a stream) or otherwise make available content through the Services including, without limitation, any text, photographs, user videos, sound recordings and the musical works embodied therein, including videos that incorporate locally stored sound recordings from your personal music library and ambient noise (“User Content”). Users of the Services may also extract all or any portion of User Content created by another user to produce additional User Content, including collaborative User Content with other users, that combine and intersperse User Content generated by more than one user. Users of the Services may also overlay music, graphics, stickers, Virtual Items (as defined and further explained in the “[Virtual Items Policy](https://www.tiktok.com/legal/virtual-items?lang=en#virtual-items-row)“) and other elements provided by TikTok (“TikTok Elements”) onto this User Content and transmit this User Content through the Services. The information and materials in the User Content, including User Content that includes TikTok Elements, have not been verified or approved by us. The views expressed by other users on the Services (including through use of the virtual gifts) do not represent our views or values.
-
-Whenever you access or use a feature that allows you to upload or transmit User Content through the Services (including via certain third party social media platforms such as Instagram, Facebook, YouTube, Twitter), or to make contact with other users of the Services, you must comply with the standards set out at “Your Access to and Use of Our Services” above. You may also choose to upload or transmit your User Content, including User Content that includes TikTok Elements, on sites or platforms hosted by third parties. If you decide to do this, you must comply with their content guidelines as well as with the standards set out at “Your Access to and Use of Our Services” above.
-
-You warrant that any such contribution does comply with those standards, and you will be liable to us and indemnify us for any breach of that warranty. This means you will be responsible for any loss or damage we suffer as a result of your breach of warranty.
-
-Any User Content will be considered non-confidential and non-proprietary. You must not post any User Content on or through the Services or transmit to us any User Content that you consider to be confidential or proprietary. When you submit User Content through the Services, you agree and represent that you own that User Content, or you have received all necessary permissions, clearances from, or are authorised by, the owner of any part of the content to submit it to the Services, to transmit it from the Services to other third party platforms, and/or adopt any third party content.
-
-If you only own the rights in and to a sound recording, but not to the underlying musical works embodied in such sound recordings, then you must not post such sound recordings to the Services unless you have all permissions, clearances from, or are authorised by, the owner of any part of the content to submit it to the Services
-
-You or the owner of your User Content still own the copyright in User Content sent to us, but by submitting User Content via the Services, you hereby grant us an unconditional irrevocable, non-exclusive, royalty-free, fully transferable, perpetual worldwide licence to use, modify, adapt, reproduce, make derivative works of, publish and/or transmit, and/or distribute and to authorise other users of the Services and other third-parties to view, access, use, download, modify, adapt, reproduce, make derivative works of, publish and/or transmit your User Content in any format and on any platform, either now known or hereinafter invented.
-
-You further grant us a royalty-free license to use your user name, image, voice, and likeness to identify you as the source of any of your User Content.
-
-For the avoidance of doubt, the rights granted in the preceding paragraphs of this Section include, but are not limited to, the right to reproduce sound recordings (and make mechanical reproductions of the musical works embodied in such sound recordings), and publicly perform and communicate to the public sound recordings (and the musical works embodied therein), all on a royalty-free basis. This means that you are granting us the right to use your User Content without the obligation to pay royalties to any third party, including, but not limited to, a sound recording copyright owner (e.g., a record label), a musical work copyright owner (e.g., a music publisher), a performing rights organization (e.g., ASCAP, BMI, SESAC, etc.) (a “**PRO**”), a sound recording PRO (e.g., SoundExchange), any unions or guilds, and engineers, producers or other royalty participants involved in the creation of User Content.
-
-**Specific Rules for Musical Works and for Recording Artists.** If you are a composer or author of a musical work and are affiliated with a PRO, then you must notify your PRO of the royalty-free license you grant through these Terms in your User Content to us. You are solely responsible for ensuring your compliance with the relevant PRO’s reporting obligations. If you have assigned your rights to a music publisher, then you must obtain the consent of such music publisher to grant the royalty-free license(s) set forth in these Terms in your User Content or have such music publisher enter into these Terms with us. Just because you authored a musical work (e.g., wrote a song) does not mean you have the right to grant us the licenses in these Terms. If you are a recording artist under contract with a record label, then you are solely responsible for ensuring that your use of the Services is in compliance with any contractual obligations you may have to your record label, including if you create any new recordings through the Services that may be claimed by your label.
-
-**Through-To-The-Audience Rights.** All of the rights you grant in your User Content in these Terms are provided on a through-to-the-audience basis, meaning the owners or operators of third party services will not have any separate liability to you or any other third party for User Content posted or used on such third party service via the Services.
-
-**Waiver of Rights to User Content.** By posting User Content to or through the Services, you waive any rights to prior inspection or approval of any marketing or promotional materials related to such User Content. You also waive any and all rights of privacy, publicity, or any other rights of a similar nature in connection with your User Content, or any portion thereof. To the extent any moral rights are not transferable or assignable, you hereby waive and agree never to assert any and all moral rights, or to support, maintain or permit any action based on any moral rights that you may have in or with respect to any User Content you Post to or through the Services.
-
-We also have the right to disclose your identity to any third party who is claiming that any User Content posted or uploaded by you to our Services constitutes a violation of their intellectual property rights, or of their right to privacy.
-
-We, or authorised third parties, reserve the right to cut, crop, edit or refuse to publish, your content at our or their sole discretion. We have the right to remove, disallow, block or delete any posting you make on our Services if, in our opinion, your post does not comply with the content standards set out at “Your Access to and Use of Our Services” above. In addition, we have the right – but not the obligation – in our sole discretion to remove, disallow, block or delete any User Content (i) that we consider to violate these Terms, or (ii) in response to complaints from other users or third parties, with or without notice and without any liability to you. As a result, we recommend that you save copies of any User Content that you post to the Services on your personal device(s) in the event that you want to ensure that you have permanent access to copies of such User Content. We do not guarantee the accuracy, integrity, appropriateness or quality of any User Content, and under no circumstances will we be liable in any way for any User Content.
-
-You control whether your User Content is made publicly available on the Services to all other users of the Services or only available to people you approve. To restrict access to your User Content, you should select the privacy setting available within the Platform.
-
-We accept no liability in respect of any content submitted by users and published by us or by authorised third parties.
-
-If you find inappropriate content that violates our [Community Guidelines](https://www.tiktok.com/community-guidelines) or have any other issues you'd like to raise, you can [send us a report](https://www.tiktok.com/legal/report/reports).
-
-TikTok takes reasonable measures to expeditiously remove from our Services any infringing material that we become aware of. It is TikTok’s policy, in appropriate circumstances and at its discretion, to disable or terminate the accounts of users of the Services who repeatedly infringe copyrights or intellectual property rights of others.
-
-While our own staff is continually working to develop and evaluate our own product ideas and features, we pride ourselves on paying close attention to the interests, feedback, comments, and suggestions we receive from the user community. If you choose to contribute by sending us or our employees any ideas for products, services, features, modifications, enhancements, content, refinements, technologies, content offerings (such as audio, visual, games, or other types of content), promotions, strategies, or product/feature names, or any related documentation, artwork, computer code, diagrams, or other materials (collectively “Feedback”), then regardless of what your accompanying communication may say, the following terms will apply, so that future misunderstandings can be avoided. Accordingly, by sending Feedback to us, you agree that:
-
-i. TikTok has no obligation to review, consider, or implement your Feedback, or to return to you all or part of any Feedback for any reason. For the avoidance of doubt, nothing in these Terms shall be construed as a waiver or limitation to statutory consumer rights that cannot be contractually limited under applicable laws;
-
-ii. Feedback is provided on a non-confidential basis, and we are not under any obligation to keep any Feedback you send confidential or to refrain from using or disclosing it in any way; and
-
-iii. You irrevocably grant us perpetual and unlimited permission to reproduce, distribute, create derivative works of, modify, publicly perform (including on a through-to-the-audience basis), communicate to the public, make available, publicly display, and otherwise use and exploit the Feedback and derivatives thereof for any purpose and without restriction, free of charge and without attribution of any kind, including by making, using, selling, offering for sale, importing, and promoting commercial products and services that incorporate or embody Feedback, whether in whole or in part, and whether as provided or as modified.
+**_In short: Our Platform will not stay the same forever. If these Terms or the Platform changes and you want to keep using the Platform in the future, you will need to agree to the changes. Our Platform will evolve as we improve it._**
 
 **8\. Indemnity**
 -----------------
 
-You agree to defend, indemnify, and hold harmless TikTok, its parents, subsidiaries, and affiliates, and each of their respective officers, directors, employees, agents and advisors from any and all claims, liabilities, costs, and expenses, including, but not limited to, attorneys’ fees and expenses, arising out of a breach by you or any user of your account of these Terms or arising out of a breach of your obligations, representation and warranties under these Terms.
+To the fullest extent allowed by law, you shall defend, indemnify, and hold harmless TikTok, its Affiliates, TikTok USDS, and their officers, directors, employees, agents and advisors against any and all claims, demands, damages, injunctions, orders, awards, settlements, losses, liabilities, liens, encumbrances, and causes of action of every kind, and all costs and expenses (including attorneys' fees and other costs of arbitration, litigation, defense, or settlement) that arise from or relate to your use of the Platform, including any breach of these Terms. Here is the key point: if someone brings a claim against us because of your actions or how you used the Platform, you are responsible for paying our costs or losses we may face as a result.
 
-**9\. EXCLUSION OF WARRANTIES**
--------------------------------
+**_In short: You agree to defend, indemnify, and hold harmless certain entities and individuals in accordance with the above._**
 
-NOTHING IN THESE TERMS SHALL AFFECT ANY STATUTORY RIGHTS THAT YOU CANNOT CONTRACTUALLY AGREE TO ALTER OR WAIVE AND ARE LEGALLY ALWAYS ENTITLED TO AS A CONSUMER.
+**9\. Dispute resolution**
+--------------------------
 
-THE SERVICES ARE PROVIDED “AS IS” AND WE MAKE NO WARRANTY OR REPRESENTATION TO YOU WITH RESPECT TO THEM. IN PARTICULAR WE DO NOT REPRESENT OR WARRANT TO YOU THAT:
+These Terms are governed by the laws of Singapore. If any dispute arises between you and us in connection with these Terms — including any question about whether these Terms are effective, valid or have come to an end — that dispute will be submitted to and finally resolved through arbitration. The arbitration will be managed and run by the Singapore International Arbitration Centre ("**SIAC**") under the Arbitration Rules of the SIAC which are in force at the time the arbitration is commenced. Those rules will also then form part of this clause. The arbitration will be seated in Singapore and will be conducted in English.
 
-*   YOUR USE OF THE SERVICES WILL MEET YOUR REQUIREMENTS;
-*   YOUR USE OF THE SERVICES WILL BE UNINTERRUPTED, TIMELY, SECURE OR FREE FROM ERROR; 
-*   ANY INFORMATION OBTAINED BY YOU AS A RESULT OF YOUR USE OF THE SERVICES WILL BE ACCURATE OR RELIABLE; AND
-*   DEFECTS IN THE OPERATION OR FUNCTIONALITY OF ANY SOFTWARE PROVIDED TO YOU AS PART OF THE SERVICES WILL BE CORRECTED.
+**_In short: We hope we do not get into a dispute but, if we do, it will be resolved by arbitration._**
 
-NO CONDITIONS, WARRANTIES OR OTHER TERMS (INCLUDING ANY IMPLIED TERMS AS TO SATISFACTORY QUALITY, FITNESS FOR PURPOSE OR CONFORMANCE WITH DESCRIPTION) APPLY TO THE SERVICES EXCEPT TO THE EXTENT THAT THEY ARE EXPRESSLY SET OUT IN THE TERMS. WE MAY CHANGE, SUSPEND, WITHDRAW OR RESTRICT THE AVAILABILITY OF ALL OR ANY PART OF OUR PLATFORM FOR BUSINESS AND OPERATIONAL REASONS AT ANY TIME WITHOUT NOTICE
+**10\. Other**
+--------------
 
-**10\. LIMITATION OF LIABILITY**
---------------------------------
+**10.1 Transferability**
 
-NOTHING IN THESE TERMS SHALL EXCLUDE OR LIMIT OUR LIABILITY FOR LOSSES WHICH MAY NOT BE LAWFULLY EXCLUDED OR LIMITED BY APPLICABLE LAW. THIS INCLUDES LIABILITY FOR DEATH OR PERSONAL INJURY CAUSED BY OUR NEGLIGENCE OR THE NEGLIGENCE OF OUR EMPLOYEES, AGENTS OR SUBCONTRACTORS AND FOR FRAUD OR FRAUDULENT MISREPRESENTATION.
+You may not transfer your rights or obligations under these Terms. TikTok may transfer its rights or obligations. If you are unhappy with such a transfer, you may end the contract at any time by deleting your account and stopping use of the Platform.
 
-SUBJECT TO THE PARAGRAPH ABOVE, WE SHALL NOT BE LIABLE TO YOU FOR:
+**10.2 Entire Agreement**
 
-(I) ANY LOSS OF PROFIT (WHETHER INCURRED DIRECTLY OR INDIRECTLY); (II) ANY LOSS OF GOODWILL; (III) ANY LOSS OF OPPORTUNITY; (IV) ANY LOSS OF DATA SUFFERED BY YOU; OR (V) ANY INDIRECT OR CONSEQUENTIAL LOSSES WHICH MAY BE INCURRED BY YOU. ANY OTHER LOSS WILL BE LIMITED TO THE AMOUNT PAID BY YOU TO TIKTOK WITHIN THE LAST 12 MONTHS.
+These Terms constitute the entire agreement between you and TikTok for your use of the Platform.
 
-ANY LOSS OR DAMAGE WHICH MAY BE INCURRED BY YOU AS A RESULT OF:
+**10.3 Open Source**
 
-*   ANY RELIANCE PLACED BY YOU ON THE COMPLETENESS, ACCURACY OR EXISTENCE OF ANY ADVERTISING, OR AS A RESULT OF ANY RELATIONSHIP OR TRANSACTION BETWEEN YOU AND ANY ADVERTISER OR SPONSOR WHOSE ADVERTISING APPEARS ON THE SERVICE;
-*   ANY CHANGES WHICH WE MAY MAKE TO THE SERVICES, OR FOR ANY PERMANENT OR TEMPORARY CESSATION IN THE PROVISION OF THE SERVICES (OR ANY FEATURES WITHIN THE SERVICES);
-*   THE DELETION OF, CORRUPTION OF, OR FAILURE TO STORE, ANY CONTENT AND OTHER COMMUNICATIONS DATA MAINTAINED OR TRANSMITTED BY OR THROUGH YOUR USE OF THE SERVICES;
-*   YOUR FAILURE TO PROVIDE US WITH ACCURATE ACCOUNT INFORMATION;
-*   OR YOUR FAILURE TO KEEP YOUR PASSWORD OR ACCOUNT DETAILS SECURE AND CONFIDENTIAL.
+The Platform contains certain open source software. Each item of open source software is subject to its own applicable license terms, which can be found at our [Open Source Software Notices](https://www.tiktok.com/legal/page/global/open-source/en).
 
-PLEASE NOTE THAT WE ONLY PROVIDE OUR PLATFORM FOR DOMESTIC AND PRIVATE USE. YOU AGREE NOT TO USE OUR PLATFORM FOR ANY COMMERCIAL OR BUSINESS PURPOSES, AND WE HAVE NO LIABILITY TO YOU FOR ANY LOSS OF PROFIT, LOSS OF BUSINESS, LOSS OF GOODWILL OR BUSINESS REPUTATION, BUSINESS INTERRUPTION, OR LOSS OF BUSINESS OPPORTUNITY.
+**10.4 No Waiver**
 
-IF DEFECTIVE DIGITAL CONTENT THAT WE HAVE SUPPLIED DAMAGES A DEVICE OR DIGITAL CONTENT BELONGING TO YOU AND THIS IS CAUSED BY OUR FAILURE TO USE REASONABLE CARE AND SKILL, WE WILL EITHER REPAIR THE DAMAGE OR PAY YOU COMPENSATION. HOWEVER, WE WILL NOT BE LIABLE FOR DAMAGE THAT YOU COULD HAVE AVOIDED BY FOLLOWING OUR ADVICE TO APPLY AN UPDATE OFFERED TO YOU FREE OF CHARGE OR FOR DAMAGE THAT WAS CAUSED BY YOU FAILING TO CORRECTLY FOLLOW INSTALLATION INSTRUCTIONS OR TO HAVE IN PLACE THE MINIMUM SYSTEM REQUIREMENTS ADVISED BY US.
+Even if we or you fail or delay in enforcing these Terms, either of us can still enforce them later.
 
-THESE LIMITATIONS ON OUR LIABILITY TO YOU SHALL APPLY WHETHER OR NOT WE HAVE BEEN ADVISED OF OR SHOULD HAVE BEEN AWARE OF THE POSSIBILITY OF ANY SUCH LOSSES ARISING.
+**10.5 Severability**
 
-YOU ARE RESPONSIBLE FOR ANY MOBILE CHARGES THAT MAY APPLY TO YOUR USE OF OUR SERVICE, INCLUDING TEXT-MESSAGING AND DATA CHARGES. IF YOU’RE UNSURE WHAT THOSE CHARGES MAY BE, YOU SHOULD ASK YOUR SERVICE PROVIDER BEFORE USING THE SERVICE.
+If any provision is revised, invalid or unenforceable, the remaining provisions of the Terms will remain in full force and effect.
 
-TO THE FULLEST EXTENT PERMITTED BY LAW, ANY DISPUTE YOU HAVE WITH ANY THIRD PARTY ARISING OUT OF YOUR USE OF THE SERVICES, INCLUDING, BY WAY OF EXAMPLE AND NOT LIMITATION, ANY CARRIER, COPYRIGHT OWNER OR OTHER USER, IS DIRECTLY BETWEEN YOU AND SUCH THIRD PARTY, AND YOU IRREVOCABLY RELEASE US AND OUR AFFILIATES FROM ANY AND ALL CLAIMS, DEMANDS AND DAMAGES (ACTUAL AND CONSEQUENTIAL) OF EVERY KIND AND NATURE, KNOWN AND UNKNOWN, ARISING OUT OF OR IN ANY WAY CONNECTED WITH SUCH DISPUTES.
+**10.6 Survival**
 
-**11\. Other Terms**
+If these Terms end for any reason — whether you leave or we end your account — the following parts will continue to apply: the rules about your content (Section 4.5), ownership of content and the licenses you give us or other users (Section 4.8), exclusion of warranties and limits on our liability (Section 5), ending the relationship (Section 6), indemnity (Section 8), how we resolve disputes (Section 9), and these other terms (Section 10). Any obligations you or we have under the law or a court order will also continue.
+
+**10.7 Language**
+
+These Terms were prepared in English and may be published in other languages. Where applicable law requires these Terms to be made available in a local language, we provide that version to meet that requirement. In the event of any inconsistency or difference in interpretation between the English text and any other language version, the English text prevails, except to the extent applicable law provides otherwise.
+
+**_In short: In the future we may sell all or part of our business or re-organize it. This means another company may end up providing the Platform to you. Just because you or we do not enforce one of these Terms, this does not change the fact that we both agree these Terms are the agreement between us._**
+
+**11\. Contacting TikTok**
+--------------------------
+
+You can contact us [here](https://www.tiktok.com/legal/report/feedback?lang=en).
+
+In some countries, the law requires us to give you additional regulatory information or contact points, even though we may not be physically present there. You can find this information [here](https://www.tiktok.com/safety/en/transparency/regional-measures).
+
+*   You can contact [bantuan@shop.tokopedia.com](mailto:bantuan@shop.tokopedia.com) for e-commerce activities
+*   You can contact [support@go-id.tokopedia.com](mailto:support@go-id.tokopedia.com) for TikTok Go by Tokopedia activities
+
+_Directorate General of Consumer Protection and Trade Order, Ministry of Trade, Republic of Indonesia_
+
+_WhatsApp: (+62) 853 1111 1010_
+
+**12\. Other Terms**
 --------------------
 
-a. **Applicable Law and Jurisdiction.** Subject to the [Supplemental Terms – Jurisdiction Specific](#supplemental-jurisdiction), these Terms, their subject matter and their formation, are governed by the laws of Singapore. Any dispute arising out of or in connection with these Terms, including any question regarding existence, validity or termination of these Terms, shall be referred to and finally resolved by arbitration administered by the Singapore International Arbitration Centre (“SIAC”) in accordance with the Arbitration Rules of the Singapore International Arbitration Centre ("SIAC Rules") for the time being in force, which rules are deemed to be incorporated by reference in this clause. The seat of the arbitration shall be Singapore. The Tribunal shall consist of three (3) arbitrators. The language of the arbitration shall be English.
-
-b. **Open Source.** The Platform contains certain open source software. Each item of open source software is subject to its own applicable license terms, which can be found at [Open Source Policy](https://www.tiktok.com/legal/open-source?lang=en).
-
-c. **Entire Agreement.** These Terms (including the Supplemental Terms below) constitute the whole legal agreement between you and TikTok and govern your use of the Services and completely replace any prior agreements between you and TikTok in relation to the Services.
-
-d. **Links.** You may link to our home page, provided you do so in a way that is fair and legal and does not damage our reputation or take advantage of it. You must not establish a link in such a way as to suggest any form of association, approval or endorsement on our part where none exists. You must not establish a link to our Services in any website that is not owned by you. The website in which you are linking must comply in all respects with the content standards set out at “Your Access to and Use of Our Services” above. We reserve the right to withdraw linking permission without notice.
-
-e. **Age Limit.** The Services are only for people 13 years old and over (with additional limits that may be set forth in the [Supplemental Terms – Jurisdiction-Specific](#supplemental-jurisdiction)). By using the Services, you confirm that you are over the relevant age specified herein. If we learn that someone under the relevant age specified above is using the Services, we will terminate that user’s account.
-
-f. **No Waiver.** Our failure to insist upon or enforce any provision of these Terms shall not be construed as a waiver of any provision or right.
-
-g. **Security.** We do not guarantee that our Services will be secure or free from bugs or viruses. You are responsible for configuring your information technology, computer programmes and platform to access our Services. You should use your own virus protection software.
-
-h. **Severability.** If any court of law, having jurisdiction to decide on this matter, rules that any provision of these Terms is invalid, then that provision will be removed from the Terms without affecting the rest of the Terms, and the remaining provisions of the Terms will continue to be valid and enforceable.
-
-i. **Questions?** Contact us at: [https://www.tiktok.com/legal/report/feedback](https://www.tiktok.com/legal/report/feedback). 
-
-### **Supplemental Terms – App Stores**
+**Supplemental Terms - App Store**
+----------------------------------
 
 To the extent permitted by applicable law, the following supplemental terms shall apply when accessing the Platform through specific devices:
 
 **_Notice regarding Apple._**
 
 *   These Terms between TikTok and you; Apple is not a party to these Terms.
-*   The license granted to you hereunder is limited to a personal, limited, non-exclusive, non-transferable right to install the Platform on the Apple device(s) authorised by Apple that you own or control for personal, non-commercial use, subject to the Usage Rules set forth in Apple’s App Store Terms of Services.
+*   The license granted to you hereunder is limited to a personal, limited, non-exclusive, non-transferable right to install the Platform on the Apple device(s) authorized by Apple that you own or control for personal, non-commercial use, subject to the Usage Rules set forth in Apple’s App Store Terms of Services.
 *   Apple is not responsible for the Platform or the content thereof and has no obligation whatsoever to furnish any maintenance or support services with respect to the Platform.
 *   In the event of any failure of the Platform to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price for the Platform, if any, to you. To the maximum extent permitted by applicable law, Apple will have no other warranty obligation whatsoever with respect to the Platform.
 *   Apple is not responsible for addressing any claims by you or a third party relating to the Platform or your possession or use of the Platform, including without limitation (a) product liability claims; (b) any claim that the Platform fails to conform to any applicable legal or regulatory requirement; and (c) claims arising under consumer protection or similar legislation.
-*   In the event of any third party claim that the Platform or your possession and use of the Platform infringes such third party’s intellectual property rights, Apple is not responsible for the investigation, defence, settlement or discharge of such intellectual property infringement claim.
+*   In the event of any third party claim that the Platform or your possession and use of the Platform infringes such third party’s intellectual property rights, Apple is not responsible for the investigation, defense, settlement or discharge of such intellectual property infringement claim.
 *   You represent and warrant that (a) you are not located in a country that is subject to a U.S. Government embargo, or that has been designated by the U.S. Government as a “terrorist supporting” country; and (b) you are not listed on any U.S. Government list of prohibited or restricted parties.
 *   Apple and its subsidiaries are third party beneficiaries of these Terms and upon your acceptance of the terms and conditions of these Terms, Apple will have the right (and will be deemed to have accepted the right) to enforce these Terms against you as a third party beneficiary hereof.
-*   TikTok expressly authorises use of the Platform by multiple users through the Family Sharing or any similar functionality provided by Apple.
+*   TikTok expressly authorizes use of the Platform by multiple users through the Family Sharing or any similar functionality provided by Apple.
 
-**_Windows Phone Store_.** By downloading the Platform from the Windows Phone Store (or its successors) operated by Microsoft, Inc. or its affiliates, you specifically acknowledge and agree that:
+**_Windows Phone Store_.** By downloading the Platform from the Windows Phone Store (or its successors) operated by Microsoft, Inc. or its affiliates, you specifically acknowledge and agree that:
 
 *   You may install and use one copy of the Platform on up to five (5) Windows Phone enabled devices that are affiliated with the Microsoft account you use to access the Windows Phone Store. Beyond that, we reserve the right to apply additional conditions or charge additional fees.
 *   You acknowledge that Microsoft Corporation, your phone manufacturer and network operator have no obligation whatsoever to furnish any maintenance and support services with respect to the Platform.
 
-**_Amazon Appstore_.** By downloading the Platform from the Amazon Appstore (or its successors) operated by Amazon Digital Services, Inc. or affiliates (“**Amazon**”), you specifically acknowledge and agree that:
+**_Amazon Appstore_.** By downloading the Platform from the Amazon Appstore (or its successors) operated by Amazon Digital Services, Inc. or affiliates (“**Amazon**”), you specifically acknowledge and agree that:
 
 *   to the extent of any conflict between (a) the Amazon Appstore Terms of Use or such other terms which Amazon designates as default end user license terms for the Amazon Appstore (“Amazon Appstore EULA Terms”), and (b) the other terms and conditions in these Terms, the Amazon Appstore EULA Terms shall apply with respect to your use of the Platform that you download from the Amazon Appstore, and
 *   Amazon does not have any responsibility or liability related to compliance or non-compliance by TikTok or you (or any other user) under these Terms or the Amazon Appstore EULA Terms.
 
-**_Google Play_.** By downloading the Platform from Google Play (or its successors) operated by Google, Inc. or one of its affiliates (“**Google**”), you specifically acknowledge and agree that:
+**_Google Play_.** By downloading the Platform from Google Play (or its successors) operated by Google, Inc. or one of its affiliates (“**Google**”), you specifically acknowledge and agree that:
 
 *   to the extent of any conflict between (a) the Google Play Terms of Services and the Google Play Business and Program Policies or such other terms which Google designates as default end user license terms for Google Play (all of which together are referred to as the “Google Play Terms”), and (b) the other terms and conditions in these Terms, the Google Play Terms shall apply with respect to your use of the Platform that you download from Google Play, and
 *   you hereby acknowledge that Google does not have any responsibility or liability related to compliance or non-compliance by TikTok or you (or any other user) under these Terms or the Google Play Terms.
 
-### **Supplemental Terms – Jurisdiction-Specific**
-
-**Australia.** If you are using our Services in Australia, the following additional terms apply. In the event of any conflict between the following additional terms and the provisions of the main body of these Terms, the following terms shall prevail.
-
-*   **Minimum age for accounts.** If you are ordinarily resident in Australia, you are only permitted to create or maintain an account on the Platform if you are at least 16 years of age. Individuals who are under 16 years of age are not permitted to create or maintain an account on the Platform.
-*   **Age Assurance.** We use information that we collect or infer about your age while you are logged onto your TikTok account (**Age Information**) to monitor for underage use of the Platform and we will deactivate your account if we become aware that you are under 16. You can appeal our decision if you think we should not have deactivated your account. We also use your Age Information to:
-
-*   analyse activity on, and ensure the security of, our platform, troubleshoot technical issues, and prevent and detect fraud;
-*   help to make sure that the content and ads you view are likely to be appropriate for your age;
-*   show you content that we think you will be interested in; and
-*   show you ads that we think you will be interested in.
-
-*   **Limitation of liability and disclaimer of warranties** set out in Section 4 does not exclude, restrict or modify the application of any guarantee, right or remedy that cannot so be excluded restricted or modified under applicable law, including Australian Consumer Law.
-*   **Indemnity** set out in Section 7 is deleted and substituted with: "You agree to defend, indemnify, and hold harmless TikTok, its parents, subsidiaries, and Affiliates, and each of their respective officers, directors, employees, agents and advisors from any and all claims, demands, damages, injunctions, orders, awards, settlements, losses, liabilities, liens, encumbrances, causes of action, of every kind and character, costs (including attorneys’ fees and other costs of arbitration, litigation, defense, or settlement), and expenses caused by a breach of your obligations, representations and warranties under these Terms. This provision and your indemnification obligations will survive any termination of your relationship with TikTok and the expiration or termination of these Terms, by either party."
-
-**Brazil.** If you are using our Services in Brazil, the following additional terms apply. In the event of any conflict between the following additional terms and the provisions of the main body of these Terms, the following terms shall prevail.
-
-*   Representation/assistance of parents and guardians. (i) if you are over 16 but under 18, you can only use and register an account upon the assistance of your parent or legal guardian and represents and warrants that you have obtained assistance in using the Services and agreeing to these Terms; (ii) if you have more than 13 years but less than 16 years, you can only use and register an account with the representation of your parents or legal guardians and must obtain agreement from your parents or legal guardians for your use of the Services and acceptance of these Terms.
-*   Applicable Law and Jurisdiction. These Terms, their subject matter and their formation, are governed by Brazilian law. You and we both agree that the courts of Brazil will have exclusive jurisdiction.
-
-**India.** If you are using our Services in India, the following additional terms apply. In the event of any conflict between the following additional terms and the provisions of the main body of these Terms, the following terms shall prevail.
-
-*   Accepting the Terms. By agreeing to these Terms and by accessing or using our Services, you acknowledge that you have read and understood these Terms and provide your consent to be bound by these Terms and our [Privacy Policy](https://www.tiktok.com/legal/privacy-policy?lang=en#privacy-row) and [Community Guidelines](https://www.tiktok.com/community-guidelines?lang=en).
-*   Your access to and use of our Services. You may not use the Services to upload, transmit, distribute, store or otherwise make available in any way (including for the purposes of creating and/or streaming content) any User Content that:
-
-*   is obscene, pornographic, paedophilic;
-*   is relating to or encouraging money laundering or gambling, or otherwise any activity that is unlawful in any manner whatsoever;
-*   harms minors in any way;
-*   deceives or misleads the addressee about the origin of such messages or communicates any information which is grossly offensive or menacing in nature; or
-*   threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign states, or public order or causes incitement to the commission of any cognisable offence or prevents investigation of any offence or is insulting any other nation.
-
-*   User–Generated Content. You hereby irrevocably waive any right to raise any objection or other claim before any authority including any copyright board in relation to the rights granted and licensed to us under these Terms, including any right under the provisions of section 30A of the (Indian) Copyright Act, 1957 or other applicable law. The above waiver is granted by you in favour of TikTok and all of its group companies, affiliates and successors in title and interest, whether existing or in future.
-*   Indemnity. In the event you are required to indemnify us pursuant to these Terms or any order or ruling of a court of law, you will obtain all necessary approvals and consents from regulatory authorities for the remittance of such amount to us.
-
-**Indonesia, Malaysia, Thailand, Singapore, Vietnam, and the Philippines.** If you are using our Services in Indonesia, Malaysia, Thailand, Singapore, Vietnam, and the Philippines, the following additional terms apply. In the event of any conflict between the following additional terms and the provisions of the main body of these Terms, the following terms shall prevail.
-
-*   You may not use the Services, without our express written consent, for any commercial or unauthorized purpose, including communicating or facilitating any commercial advertisement or promotion of products or services offered, for sale or otherwise, whether on the Platform or on sites or platforms hosted by third parties (including via third party e-commerce platforms), or solicitation or spamming. Notwithstanding anything in this clause, insofar as we have given our express written consent for your use of the Services for commercial purposes, you are allowed to download or otherwise copy your User Content (but not any other content in the Services) to facilitate commercial advertisement or promotion of products or services offered on sites or platforms hosted by third parties. However, you may not authorise any third party to download or copy your User Content on your behalf for such purposes.
-
-**Indonesia.** If you are using our Services in Indonesia, the following additional terms apply. In the event of any conflict between the following additional terms and the provisions of the main body of these Terms, the following terms shall prevail.
-
-*   **Accepting the Terms.** By participating in the Services, you represent that you are at least 21 years of age or married or not under guardianship. If you are below 21 years old and you are not married, your account must be opened under the name of your parent(s) or guardian(s). Further, you represent and warrant that you have obtained consent from your parent(s) or legal guardian(s) unless you indicate otherwise. By consenting, your parent(s) or legal guardian(s) are agreeing to take responsibility for: (i) all your actions in connection with your access to the Services; (ii) any fees or charges associated with your use of any of the Services (as applicable); (iii) your compliance with this Terms; and (iv) ensuring that any of your participation in Services will not, in any event, result in any violation of applicable laws and regulations relating to child protections. If you do not have consent from your parent(s) or legal guardian(s) and your parent(s) or guardian(s) is not willing to open the account under their name, you must cease accessing the Services.”
-*   **Limitation of Liabilities.** No limitation of liabilities set out in Section 10 (Limitation of Liability) above shall not be applicable to the extent any loss or damage is incurred by you as a result of our willful misconduct or negligence.
-*   **Age Limit.** The Services are only for people 14 years old and over in Indonesia.
-*   **Language.** These Terms has been prepared in the English language and Indonesian language. In the event of any inconsistency or different interpretation between the English text and Indonesian text, the English text shall prevail and the relevant Indonesian text shall be deemed to be automatically amended to conform with and to make the relevant Indonesian text consistent with the relevant English text. Each party acknowledges that it has read these Terms and understands its content and that these Terms have been entered into freely and without duress. You acknowledge that you fully understand the language and the content of these Terms, and you agree that you will not use the provisions under Law of the Republic of Indonesia No. 24 of 2009 on Flag, Language, State Emblem and National Anthem or any of its implementing regulations to invalidate these Terms.
-*   **_Reports/Complaints -_** _Further reporting/complaints resources on TikTok:_
-
-*   _[https://www.tiktok.com/legal/report/feedback](https://www.tiktok.com/legal/report/feedback)_
-*   [bantuan@shop.tokopedia.com](mailto:bantuan@shop.tokopedia.com) (for reports/complaints regarding e-commerce activities)
-*   [support@go-id.tokopedia.com](mailto:support@go-id.tokopedia.com) (for reports/complaints regarding TikTok Go by Tokopedia activities)
-
-_Directorate General of Consumer Protection and Trade Order, Ministry of Trade, Republic of Indonesia_
-
-_WhatsApp: (+62) 853 1111 1010_
-
-**United Arab Emirates.** If you are using our Services in the United Arab Emirates (“**UAE**”), the following additional terms shall apply. In the event of any conflict between the following additional terms and the provisions of the main body of these Terms, the following terms shall prevail.
-
-*   Accepting the Terms: By agreeing to these Terms and accessing or using our Services, you acknowledge that you have read and understood these Terms, the additional terms herein and provide your consent to be bound by these Terms, the Privacy Policy, the Community Guidelines and all other policies or agreements referred to herein.
-
-**Mexico.** If you are using our Services in Mexico, the following additional terms shall apply. In the event of any conflict between the following additional terms and the provisions of the main body of these Terms, the following terms shall prevail.
-
-*   If you are under age 18, you may only use the Services with the consent of your parent or legal guardian. Please be sure your parent or legal guardian has reviewed, discussed and agreed to these Terms, with you.
-
-**Turkey.** Contact our representative in Turkey within the scope of the Law No. 5651:
-
-TikTok İstanbul Dijital Medya ve Reklam Limited Şirketi
-
-Esentepe Mah. Harman 1 Sk. Nida Kule Blok No:7-9/26 Şişli İstanbul
-
-[tiktokturkey@hs03.kep.tr](mailto:tiktokturkey@hs03.kep.tr)
+**END OF TERMS OF SERVICE**
