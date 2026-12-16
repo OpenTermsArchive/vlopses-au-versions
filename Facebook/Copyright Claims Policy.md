@@ -523,14 +523,6 @@ Are there any limits to trademark rights?
 
 Copy link
 
-What are trademark rights limits?
-
-What is nominative fair use?
-
-What is trademark geographic limit?
-
-I have a different question
-
 Not all uses of a trademark without permission from the rights owner are necessarily an infringement of that trademark. The use of a trademark is only infringing if it’s likely to confuse people regarding the source, endorsement or affiliation of products or services. So, if a trademark is used in a way that is unlikely to cause consumer confusion, that use is generally not considered infringing.
 
 Simply referring to a trademark for the purpose of discussing the product or service offered probably won’t be an infringing use of the trademark, as long as that reference doesn’t use more of the trademark than is needed to make its point. In fact, you might need to use the trademark to describe or comment on a particular product or service. This is known as the doctrine of nominative fair use, and typically permits such uses as commentary, criticism, parody, reviews and, in some countries, comparative advertising.
@@ -917,9 +909,9 @@ Related Articles
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[What happens when I submit a trademark report to Meta?](https://www.facebook.com/help/493458120789098/?helpref=related_articles)
-
 [What information you need to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
+
+[What happens when I submit a trademark report to Meta?](https://www.facebook.com/help/493458120789098/?helpref=related_articles)
 
 [What information do I need to include in a trademark report to Meta?](https://www.facebook.com/help/303715969677454/?helpref=related_articles)
 
@@ -933,13 +925,13 @@ Related Articles
 
 * * *](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[What happens when I submit a trademark report to Meta?
-
-* * *](https://www.facebook.com/help/493458120789098/?helpref=related_articles)
-
 [What information you need to include in a copyright report to Meta
 
 * * *](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
+
+[What happens when I submit a trademark report to Meta?
+
+* * *](https://www.facebook.com/help/493458120789098/?helpref=related_articles)
 
 [What information do I need to include in a trademark report to Meta?](https://www.facebook.com/help/303715969677454/?helpref=related_articles)
 
@@ -953,26 +945,26 @@ Resolve issues, make changes and get support in real time
 - - -
 
 *   [Policies](https://www.facebook.com/help/463972400461409/?helpref=breadcrumb)
-*   [Intellectual property](https://www.facebook.com/help/399224883474207/?helpref=breadcrumb)
+*   [Intellectual Property](https://www.facebook.com/help/399224883474207/?helpref=breadcrumb)
 
 About reports for infringement for someone else's IP on Facebook
 ================================================================
 
 Copy link
 
-Report copyright infringement
+Report a copyright infringement
 
-Report trademark infringement
+Report a trademark infringement
 
-Who can report infringement?
+Who can report IP infringement?
 
-I am an authorised representative
+How do I notify rights owners?
 
 I have a different question
 
-Only an intellectual property rights owner or their authorised representative may report a suspected infringement. If you believe that content on Facebook infringes someone else's copyright or trademark rights, you may want to let the rights owner know.
+Only an intellectual property rights owner or their authorized representative may report a suspected infringement. If you believe content on Facebook infringes someone else’s copyright or trademark rights, you may want to let the rights owner know.
 
-Related articles
+Related Articles
 ----------------
 
 [What to do before you report IP infringement on Facebook](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
@@ -985,7 +977,7 @@ Related articles
 
 [How to report trademark infringement on Facebook](https://www.facebook.com/help/191999230901156/?helpref=related_articles)
 
-Related articles
+Related Articles
 
 [What to do before you report IP infringement on Facebook
 
