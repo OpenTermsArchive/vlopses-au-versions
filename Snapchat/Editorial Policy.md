@@ -1,5 +1,3 @@
-* * *
-
 Content Guidelines for Recommendation Eligibility
 
 
