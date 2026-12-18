@@ -47,7 +47,7 @@ We collect information to provide, personalise, and improve the Platform. The in
 
 **Inferred Information.** We infer information about you such as your age, gender, location, interests based on the information we have about you. We use inferences, for example, to keep the Platform safe, to show you relevant information, and, where permitted, to serve you personalised ads.
 
-**Cookies**. We and our partners use cookies and similar tracking technologies to operate and provide the Platform. For example, we use cookies to remember your language preferences, make sure you don’t see the same video more than once, and for security purposes. We also use these technologies for marketing purposes, to provide you with advertising on and off the Platform, and measure the effectiveness of ads and other content. To learn more about our use of cookies, please see our [Cookies Policy](https://www.tiktok.com/legal/tiktok-website-cookies-policy). We will obtain your consent to our use of cookies where required by law.
+**Cookies**. We and our partners use cookies and similar tracking technologies to operate and provide the Platform. For example, we use cookies to remember your language preferences, make sure you don’t see the same video more than once, and for security purposes. We also use these technologies for marketing purposes, to provide you with advertising on and off the Platform, and measure the effectiveness of ads and other content.
 
 ### **Information From Other Sources**
 
@@ -196,10 +196,6 @@ We may amend or update this Privacy Policy from time to time. We will notify you
 -----------
 
 If you have questions, complaints or requests regarding this Privacy Policy or wish to exercise your rights, please contact us at: [https://www.tiktok.com/legal/report/privacy](https://www.tiktok.com/legal/report/privacy). We will endeavour to deal with your request as soon as possible. This is without prejudice to your right to make a complaint with a relevant data protection authority, where applicable.
-
-_Data Protection Officer (DPO)._ If you wish to contact TikTok's Data Protection Officer, please contact us at: [https://www.tiktok.com/legal/report/DPO](https://www.tiktok.com/legal/report/DPO).
-
-You also have the right to lodge a complaint with the Nigeria Data Protection Commission via email at [info@ndpc.gov.ng](mailto:info@ndpc.gov.ng) or through platforms available for complaints via its website at [https://ndpc.gov.ng/](https://ndpc.gov.ng/).
 
 **Data Controller(s)**:
 
