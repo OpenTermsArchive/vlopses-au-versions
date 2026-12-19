@@ -1,4 +1,5 @@
 Log into Instagram
+------------------
 
 Mobile number, username or email
 
@@ -15,6 +16,7 @@ Log in with Facebook
 - - -
 
 Log into Instagram
+------------------
 
 Mobile number, username or email
 
