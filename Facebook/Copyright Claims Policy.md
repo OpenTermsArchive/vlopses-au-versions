@@ -719,64 +719,64 @@ Resolve issues, make changes and get support in real time
 - - -
 
 *   [Policies](https://www.facebook.com/help/463972400461409/?helpref=breadcrumb)
-*   [Intellectual property](https://www.facebook.com/help/399224883474207/?helpref=breadcrumb)
+*   [Intellectual Property](https://www.facebook.com/help/399224883474207/?helpref=breadcrumb)
 
-Content that I posted on Facebook was removed because it was reported for intellectual property infringement. What are my next steps?
-=====================================================================================================================================
+Content I posted on Facebook was removed because it was reported for intellectual property infringement. What are my next steps?
+================================================================================================================================
 
 Copy link
 
-What is intellectual property infringement?
+How do I appeal Facebook content removal?
 
-How do I appeal content removal?
+What is a Facebook trademark report?
 
-What happens to removed content?
+How do I appeal a Facebook trademark report?
 
 I have a different question
 
 When we receive a report from a rights owner claiming that content you posted on Facebook infringes their intellectual property rights, we may need to promptly remove that content from Facebook without contacting you first.
 
-If we remove content that you posted because of an intellectual property report submitted through our online form, you'll receive a notification from Facebook that may include the name and email address of the rights owner who made the report and/or other details of the report. If you believe the content shouldn't have been removed, you can follow up with the rights owner directly to try to resolve the issue.
+If we remove content you posted because of an intellectual property report submitted through our online form, you’ll receive a notification from Facebook that may include the name and email address of the rights owner who made the report and/or other details of the report. If you believe the content shouldn’t have been removed, you can follow up with the rights owner directly to try to resolve the issue.
 
-If you're an admin on a Page, and content that another admin posted on the Page was removed due to an intellectual property report, you'll receive a notification with information about the content that was removed, as well as the name of the other admin who posted it.
+If you're an admin on a Page, and content another admin posted on the Page was removed due to an intellectual property report, you'll receive a notification with information about the content that was removed, as well as the name of the other admin who posted it.
 
 Appealing the removal of content
 --------------------------------
 
-If your content was removed because of a trademark report, you can submit an appeal. Instructions will be available for you in the notification that you receive from us in your Facebook account. [Learn more](https://www.facebook.com/help/www/561080341172839?helpref=platform_switcher) about our appeals process.
+If your content was removed because of a trademark report, you can submit an appeal. Instructions will be available for you in the notification you receive from us in your Facebook account. [Learn more](https://www.facebook.com/help/www/561080341172839?helpref=platform_switcher) about our appeals process.
 
-Related articles
+Related Articles
 ----------------
 
 [Repeated intellectual property infringement on Facebook](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
-[What to do if Facebook didn't remove content you reported](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
-
 [How to appeal a Facebook copyright content removal](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+
+[What to do if Facebook didn't remove content you reported](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
 
 [How to request a review of removed Facebook content](https://www.facebook.com/help/2090856331203011/?helpref=related_articles)
 
-[How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
+[What happens when Facebook removes my content?](https://www.facebook.com/help/260743102021762/?helpref=related_articles)
 
-Related articles
+Related Articles
 
 [Repeated intellectual property infringement on Facebook
 
 * * *](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
-[What to do if Facebook didn't remove content you reported
-
-* * *](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
-
 [How to appeal a Facebook copyright content removal
 
 * * *](https://www.facebook.com/help/194353905193770/?helpref=related_articles)
+
+[What to do if Facebook didn't remove content you reported
+
+* * *](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
 
 [How to request a review of removed Facebook content
 
 * * *](https://www.facebook.com/help/2090856331203011/?helpref=related_articles)
 
-[How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
+[What happens when Facebook removes my content?](https://www.facebook.com/help/260743102021762/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -917,11 +917,11 @@ Related Articles
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[What to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
-
 [What happens when I submit a trademark report to Meta?](https://www.facebook.com/help/493458120789098/?helpref=related_articles)
 
 [What information do I need to include in a trademark report to Meta?](https://www.facebook.com/help/303715969677454/?helpref=related_articles)
+
+[What to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
 
 Related Articles
 
@@ -933,15 +933,15 @@ Related Articles
 
 * * *](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[What to include in a copyright report to Meta
-
-* * *](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
-
 [What happens when I submit a trademark report to Meta?
 
 * * *](https://www.facebook.com/help/493458120789098/?helpref=related_articles)
 
-[What information do I need to include in a trademark report to Meta?](https://www.facebook.com/help/303715969677454/?helpref=related_articles)
+[What information do I need to include in a trademark report to Meta?
+
+* * *](https://www.facebook.com/help/303715969677454/?helpref=related_articles)
+
+[What to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -1196,9 +1196,9 @@ Related Articles
 
 [Reporting Trademark Infringements](https://www.facebook.com/help/440684869305015/?helpref=related_articles)
 
-[What to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
-
 [Does a trademark need to be registered to be protected?](https://www.facebook.com/help/1430594943641002/?helpref=related_articles)
+
+[What to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
 
 Related Articles
 
@@ -1214,11 +1214,11 @@ Related Articles
 
 * * *](https://www.facebook.com/help/440684869305015/?helpref=related_articles)
 
-[What to include in a copyright report to Meta
+[Does a trademark need to be registered to be protected?
 
-* * *](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
+* * *](https://www.facebook.com/help/1430594943641002/?helpref=related_articles)
 
-[Does a trademark need to be registered to be protected?](https://www.facebook.com/help/1430594943641002/?helpref=related_articles)
+[What to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -1642,24 +1642,26 @@ Resolve issues, make changes and get support in real time
 - - -
 
 *   [Policies](https://www.facebook.com/help/463972400461409/?helpref=breadcrumb)
-*   [Intellectual Property](https://www.facebook.com/help/399224883474207/?helpref=breadcrumb)
+*   [Intellectual property](https://www.facebook.com/help/399224883474207/?helpref=breadcrumb)
 
 Copyright
 =========
 
 How do I report copyright infringement?
 
+How do I protect my copyrighted work?
+
 What is Facebook copyright policy?
 
-How do I protect my copyrighted work?
+What are intellectual property tools?
 
 I have a different question
 
-These articles provide information about copyrights, including how you can protect your own copyrighted works and avoid infringing the copyrights of others. We also provide information about how Facebook addresses reported copyright infringement. If you believe someone is using your copyrighted work without your permission, you can report it by [filling out this form](https://l.facebook.com/l.php?u=https%3A%2F%2Fhelp.meta.com%2Frequests%2F1523801815366035%2F).
+These articles provide information about copyrights, including how you can protect your own copyrighted works and avoid infringing the copyrights of others. We also provide information about how Facebook addresses reported copyright infringement. If you believe that someone is using your copyrighted work without your permission, you can report it by [filling in this form](https://l.facebook.com/l.php?u=https%3A%2F%2Fhelp.meta.com%2Frequests%2F1523801815366035%2F).
 
-Laws in different countries may vary. For more information on copyright law, you can visit the website of the [U.S. Copyright Office](https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.copyright.gov%2F) or the [World Intellectual Property Organization (WIPO)](https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.wipo.int%2Fportal%2Fen%2Findex.html). Facebook can’t provide you with legal advice, so you may want to speak with an attorney if you have more questions about copyright.
+Laws in different countries may vary. For more information on copyright law, you can visit the website of the [US. Copyright Office](https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.copyright.gov%2F) or the [World Intellectual Property Organisation (WIPO)](https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.wipo.int%2Fportal%2Fen%2Findex.html). Facebook can't provide you with legal advice, so you may want to speak with a lawyer if you have more questions about copyright.
 
-Learn More About Copyright
+Learn more about copyright
 --------------------------
 
 What is copyright and what does it protect?
@@ -1670,14 +1672,14 @@ What rights do I have as a copyright owner?
 
 About how long copyright protection lasts
 
-What’s the difference between copyright and trademark?
+What's the difference between copyright and trademark?
 
-Copyright and Posting Content on Facebook
+Copyright and posting content on Facebook
 -----------------------------------------
 
 How to avoid copyright infringement when you post on Facebook
 
-What are fair use and other exceptions to copyright
+What are fair use and other exceptions to copyright?
 
 Unintentional actions can still violate copyright on Facebook
 
@@ -1689,7 +1691,7 @@ Repeated intellectual property infringement on Facebook
 
 How does Meta process United States Digital Millennium Copyright Act (DMCA) counter-notifications?
 
-Reporting Copyright Infringement on Facebook
+Reporting copyright infringement on Facebook
 --------------------------------------------
 
 How do I report copyright infringement on Facebook?
@@ -1712,7 +1714,7 @@ Report a third-party app on Facebook that you think infringes your intellectual 
 
 How to retract an intellectual property report on Facebook
 
-Rights Manager and Other Intellectual Property Tools
+Rights Manager and other intellectual property tools
 ----------------------------------------------------
 
 Tools Facebook provides to protect your intellectual property
@@ -2429,7 +2431,7 @@ Resolve issues, make changes and get support in real time
 - - -
 
 *   [Policies](https://www.facebook.com/help/463972400461409/?helpref=breadcrumb)
-*   [Intellectual property](https://www.facebook.com/help/399224883474207/?helpref=breadcrumb)
+*   [Intellectual Property](https://www.facebook.com/help/399224883474207/?helpref=breadcrumb)
 
 How does Meta process United States Digital Millennium Copyright Act (DMCA) counter-notifications?
 ==================================================================================================
@@ -2440,28 +2442,28 @@ What is a DMCA counter-notification?
 
 How do I file a DMCA counter-notification?
 
-What happens after I file a counter-notification?
+What happens after a counter-notification?
 
-How long does a DMCA counter-notification take?
+How long does a DMCA process take?
 
 I have a different question
 
-Meta complies with the notice-and-takedown procedures set out in section 512(c) of the United States Digital Millennium Copyright Act (DMCA), which applies to content reported and removed for violating US copyrights.
+Meta complies with the notice-and-takedown procedures set out in section 512(c) of the United States Digital Millennium Copyright Act (DMCA), which applies to content reported and removed for violating U.S. copyrights.
 
-If your content is removed under the DMCA, you'll receive instructions about how to file a counter-notification in the message that we send you. You should only submit a counter-notification if the content was removed because of a mistake or misidentification. Please note that if your content was removed for reasons unrelated to a copyright report, you may not receive a response from us.
+If your content is removed under the DMCA, you'll receive instructions about how to file a counter-notification in the message we send you. You should only submit a counter-notification if the content was removed because of a mistake or misidentification. Please note that if your content was removed for reasons unrelated to a copyright report, you may not receive a response from us.
 
 When we receive a valid DMCA counter-notification, we forward it to the party that reported the content. The information they receive includes your contact information, which they can use to contact you.
 
-If we provide your counter-notification to the party that reported the content, and they don't notify us that they have filed a court action seeking an order to keep the content down, we will restore or cease disabling eligible content under the DMCA. This process can take up to 14 working days. Please note, in rare instances, we may not be able to restore content because of technical limitations. If this happens, we'll send you an update letting you know you may repost the content at your discretion.
+If we provide your counter-notification to the party that reported the content, and they don't notify us that they have filed a court action seeking an order to keep the content down, we will restore or cease disabling eligible content under the DMCA. This process can take up to 14 business days. Please note, in rare instances, we may not be able to restore content due to technical limitations. If this happens, we’ll send you an update letting you know you may repost the content at your discretion.
 
-Content that is restored based on a valid DMCA counter-notification will not be counted against you under our [Repeat Infringer policy](https://www.facebook.com/help/350712395302528?helpref=faq_content).
+Content that is restored based on a valid DMCA counter-notification will not be counted against you under our [repeat infringer policy](https://www.facebook.com/help/350712395302528?helpref=faq_content).
 
-Related articles
+Related Articles
 ----------------
 
 [How do I contact Meta's Digital Millennium Copyright Act (DMCA) designated agent?](https://www.facebook.com/help/190268144407210/?helpref=related_articles)
 
-[About e-invoicing for Taiwan](https://www.facebook.com/help/210051233703663/?helpref=related_articles)
+[About E-Invoicing for Taiwan](https://www.facebook.com/help/210051233703663/?helpref=related_articles)
 
 [Copyright](https://www.facebook.com/help/1020633957973118/?helpref=related_articles)
 
@@ -2469,13 +2471,13 @@ Related articles
 
 [How dispute settlement bodies work in the EU for Facebook](https://www.facebook.com/help/2345573922310411/?helpref=related_articles)
 
-Related articles
+Related Articles
 
 [How do I contact Meta's Digital Millennium Copyright Act (DMCA) designated agent?
 
 * * *](https://www.facebook.com/help/190268144407210/?helpref=related_articles)
 
-[About e-invoicing for Taiwan
+[About E-Invoicing for Taiwan
 
 * * *](https://www.facebook.com/help/210051233703663/?helpref=related_articles)
 
@@ -2827,7 +2829,7 @@ Related Articles
 
 [What information do I need to include in a trademark report to Meta?](https://www.facebook.com/help/303715969677454/?helpref=related_articles)
 
-[How to avoid copyright infringement when you post on Facebook](https://www.facebook.com/help/308895412492789/?helpref=related_articles)
+[Unintentional actions can still violate copyright on Facebook](https://www.facebook.com/help/225191540826940/?helpref=related_articles)
 
 Related Articles
 
@@ -2847,7 +2849,7 @@ Related Articles
 
 * * *](https://www.facebook.com/help/303715969677454/?helpref=related_articles)
 
-[How to avoid copyright infringement when you post on Facebook](https://www.facebook.com/help/308895412492789/?helpref=related_articles)
+[Unintentional actions can still violate copyright on Facebook](https://www.facebook.com/help/225191540826940/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -2914,9 +2916,9 @@ Related Articles
 
 [Intellectual Property](https://www.facebook.com/help/399224883474207/?helpref=related_articles)
 
-[Unintentional actions can still violate copyright on Facebook](https://www.facebook.com/help/225191540826940/?helpref=related_articles)
-
 [How to avoid copyright infringement when you post on Facebook](https://www.facebook.com/help/308895412492789/?helpref=related_articles)
+
+[What to do if Facebook removed your content for IP infringement](https://www.facebook.com/help/365111110185763/?helpref=related_articles)
 
 Related Articles
 
@@ -2932,11 +2934,11 @@ Related Articles
 
 * * *](https://www.facebook.com/help/399224883474207/?helpref=related_articles)
 
-[Unintentional actions can still violate copyright on Facebook
+[How to avoid copyright infringement when you post on Facebook
 
-* * *](https://www.facebook.com/help/225191540826940/?helpref=related_articles)
+* * *](https://www.facebook.com/help/308895412492789/?helpref=related_articles)
 
-[How to avoid copyright infringement when you post on Facebook](https://www.facebook.com/help/308895412492789/?helpref=related_articles)
+[What to do if Facebook removed your content for IP infringement](https://www.facebook.com/help/365111110185763/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
