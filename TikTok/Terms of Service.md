@@ -323,21 +323,16 @@ These Terms were prepared in English and may be published in other languages. Wh
 **11\. Contacting TikTok**
 --------------------------
 
+You can contact us [here](https://www.tiktok.com/legal/report/feedback?lang=en).
+
+In some countries, the law requires us to give you additional regulatory information or contact points, even though we may not be physically present there. You can find this information [here](https://www.tiktok.com/safety/en/transparency/regional-measures).
+
 *   You can contact [bantuan@shop.tokopedia.com](mailto:bantuan@shop.tokopedia.com) for e-commerce activities
 *   You can contact [support@go-id.tokopedia.com](mailto:support@go-id.tokopedia.com) for TikTok Go by Tokopedia activities
 
 _Directorate General of Consumer Protection and Trade Order, Ministry of Trade, Republic of Indonesia_
 
 _WhatsApp: (+62) 853 1111 1010_
-
-You can contact us [here](https://www.tiktok.com/legal/report/feedback?lang=en).
-
-Contact our representative in Türkiye within the scope of the Law No. 5651:
-
-TİKTOK İSTANBUL DİJİTAL MEDYA VE REKLAM LİMİTED ŞİRKETİ
-
-Esentepe Mah. Harman 1 Sk. NIDA KULE Apt. NO: 7 -9 / 26  
-ŞİŞLİ/İSTANBUL [tiktokturkey@hs03.kep.tr](mailto:tiktokturkey@hs03.kep.tr)
 
 **12\. Other Terms**
 --------------------
