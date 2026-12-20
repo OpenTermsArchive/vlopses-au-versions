@@ -466,8 +466,3 @@ Data Protection Officer (DPO). If you wish to contact TikTok's Data Protection O
 You can also contact us at the following postal address.
 
 *   TikTok Pte. Ltd, 1 Raffles Quay, #26-10, South Tower, Singapore 048583
-
-**Jurisdiction-Specific Links**
--------------------------------
-
-If you are in Brazil, please refer to the Brazil Privacy Addendum for further information. [https://www.tiktok.com/legal/privacy-addendum-for-brazil](https://www.tiktok.com/legal/privacy-addendum-for-brazil)
