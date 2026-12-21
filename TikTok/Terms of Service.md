@@ -171,8 +171,6 @@ By creating, posting, inputting, generating, or otherwise making content availab
 
 This license to use your content allows TikTok, our Affiliates, TikTok USDS, service providers and business partners to access, reproduce, distribute, share, download, adapt or make derivative works, perform and communicate your content to the public, for the purposes of operating, improving and providing the Platform and developing new technologies (including training, testing, and improving our AI products, machine learning models and algorithms) and services, subject to your Platform settings.
 
-The commercial exposure and visibility provided by the Platform inherently holds economic value in exchange for the license you grant to us.
-
 If you send us comments, ideas or feedback, you agree we may use them to operate, develop, improve and provide the Platform without paying you or giving you anything in return.
 
 We may make certain content available on the Platform for you to use ("**TikTok Content**"). We, or the rights holders of such content that let us provide it to you, retain all rights in and to the TikTok Content.
@@ -229,7 +227,7 @@ Output is provided "as is" and is made available to you without any representati
 *   **_Content being removed or made unavailable, including because we are enforcing our rules or following a court order, or_**
 *   **_Your account being suspended or terminated, or our relationship with you coming to an end._**
 
-**As far as the law allows, our responsibility — and that of our Affiliates, service providers, business partners, their affiliates, and each of our and their officers, directors, employees, agents, and advisors — is limited as follows. None of us will be responsible to you under these Terms (whether based on tort, breach of contract, or any other legal basis) for any losses that are indirect, or that neither of us could have reasonably expected when you agreed to these Terms. This includes (but is not limited to) punitive, consequential, incidental, exemplary, or special damages or losses, as well as lost profits (whether direct or indirect), damage to your reputation, loss of business value or goodwill, missed opportunities, lost expected savings, or loss or damage to your data — even if we were told these losses might happen.**
+**As far as the law allows, our responsibility — and that of our Affiliates, service providers, business partners, their affiliates, and each of our and their officers, directors, employees, agents, and advisors — is limited as follows. None of us will be responsible to you under these Terms (whether based on tort, breach of contract, or any other legal basis) for any losses that are indirect, or that neither of us could have reasonably expected when you agreed to these Terms. This includes (but is not limited to) punitive, consequential, incidental, exemplary, or special damages or losses, as well as lost profits (whether direct or indirect), damage to your reputation, loss of business value or goodwill, missed opportunities, lost expected savings, or loss or damage to your data — even if we were told these losses might happen. The most we (including our Affiliates, service providers, business partners, their affiliates, and each of our and their officers, directors, employees, agents, and advisors) will ever owe you in total for anything related to these Terms or your use of the Platform is the greater of US$100 or the total amount you have paid us in the 12 months before the claim arose.**
 
 **Third-party applications and services.** You can use apps and services made by third parties that work with the Platform. For example, you might log in to the Platform using a single sign-on tool, or share content on other social media platforms. The Platform may also use third-party services, including software and products, to power its generative AI features.
 
@@ -278,16 +276,16 @@ You agree to check these Terms regularly so you stay up to date, and to review t
 **8\. Indemnity**
 -----------------
 
-To the fullest extent allowed by law, you shall defend, indemnify, and hold harmless TikTok, its Affiliates, TikTok USDS, and their officers, directors, employees, agents and advisors against any and all claims, demands, damages, injunctions, orders, awards, settlements, losses, liabilities, liens, encumbrances, and causes of action of every kind, and all costs and expenses (including attorneys' fees and other costs of arbitration, litigation, defense, or settlement) that arise from or relate to your use of the Platform, including any breach of these Terms. Here is the key point: if someone brings a claim against us because of your actions or how you used the Platform, you are responsible for paying our costs or losses we may face as a result.
+You agree to defend, indemnify, and hold harmless TikTok, its parents, subsidiaries, Affiliates, TikTok USDS and each of their respective officers, directors, employees, agents and advisors from any and all claims, demands, damages, injunctions, orders, awards, settlements, losses, liabilities, liens, encumbrances, causes of action, of every kind and character, costs (including attorneys’ fees and other costs of arbitration, litigation, defense, or settlement), and expenses caused by a breach of your obligations, representations and warranties under these Terms.
 
 **_In short: You agree to defend, indemnify, and hold harmless certain entities and individuals in accordance with the above._**
 
 **9\. Dispute resolution**
 --------------------------
 
-The laws of your country of residence apply to these Terms and to any claims or disputes that arise from or relate to them. If there is a legal dispute, it must be brought only in the courts of your country of residence. You also agree to submit to the jurisdiction of those courts — meaning you will not challenge their right to hear the case.
+These Terms are governed by the laws of Singapore. If any dispute arises between you and us in connection with these Terms — including any question about whether these Terms are effective, valid or have come to an end — that dispute will be submitted to and finally resolved through arbitration. The arbitration will be managed and run by the Singapore International Arbitration Centre ("**SIAC**") under the Arbitration Rules of the SIAC which are in force at the time the arbitration is commenced. Those rules will also then form part of this clause. The arbitration will be seated in Singapore and will be conducted in English.
 
-**_In short: We hope we do not get into a dispute but, if we do, it will be addressed in your country of residence._**
+**_In short: We hope we do not get into a dispute but, if we do, it will be resolved by arbitration._**
 
 **10\. Other**
 --------------
