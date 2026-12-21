@@ -261,4 +261,4 @@ In these terms, “include” or “including” means “including but not limi
 **Governing Law  
 **All claims arising out of or relating to these terms or the Service will be governed by California law, except California’s conflict of laws rules, and will be litigated exclusively in the federal or state courts of Santa Clara County, California, USA. You and YouTube consent to personal jurisdiction in those courts.  To the extent that applicable local law prevents certain disputes from being resolved in a California court, then you can file those disputes in your local courts. Likewise, if applicable local law prevents your local court from applying California law to resolve these disputes, then these disputes will be governed by the applicable local laws of your country, state, or other place of residence.
 
-#### November 6, 2023 થી લાગુ થાય છે ([પહેલાંનું વર્ઝન જુઓ](https://www.youtube.com/t/terms?archive=20220105))
+#### November 6, 2023 से लागू ([पिछला वर्शन देखें](https://www.youtube.com/t/terms?archive=20220105))
