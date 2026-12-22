@@ -64,7 +64,7 @@ VII. After placing all the return items in one package, please print and tape th
 
 VIII. You can check the refund status of your items on your order details page or through Temu's SMS/Email/Push notifications.
 
-![](https://mktimg.kwcdn.com/fancy-image-combine/0cbd3d/6BqFiOBNj1/133b2b15646a4625bcc0c74e5377ef78.png?imageMogr2/format/avif/quality/70)
+![](https://mktimg.kwcdn.com/fancy-image-combine/0cbd3d/6BqFiOBNj1/4d191ffb00444149aaa2022e3626bf5b.png?imageMogr2/format/avif/quality/70)
 
 Start return
 
