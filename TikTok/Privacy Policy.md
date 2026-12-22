@@ -157,12 +157,6 @@ To support our global operations:
 
 These entities commit to processing information in compliance with applicable privacy laws and to implementing appropriate security measures to protect your information.
 
-The certain entities in our Corporate Group that are given limited remote access to information described in the “What Information We Collect” section are located in a number of countries and regions including, but not limited to, Australia, Brazil, China, the European Union, Indonesia, Israel, Japan, Malaysia, the Philippines, Singapore, South Korea, the United Kingdom, and the United States.
-
-For information about how we or our service providers (including service providers outside of your country of residence) process personal information, please contact us using the contact information set out below.
-
-We and our service providers may disclose your personal information if we are required or permitted by applicable law or legal process, which may include lawful access by foreign courts, law enforcement or other government authorities in the jurisdictions in which we or our service providers operate.
-
 **Our Legal Bases and How We Process Your Information**
 -------------------------------------------------------
 
@@ -185,9 +179,11 @@ We retain your information for as long as necessary to provide the Platform and 
 **Information relating to children and teens**
 ----------------------------------------------
 
-You must be at least 16 years old to use the Platform. If you believe that there is a user who is below this minimum age, please contact us at this [webform](https://support.tiktok.com/safety-hc/report-a-problem/report-underage-accounts-on-tiktok).
+You must be at least 13 years old to use the Platform. In certain cases this age may be higher due to local regulatory requirements. If you believe that there is a user who is below this minimum age, please contact us using this [webform](https://support.tiktok.com/safety-hc/report-a-problem/report-underage-accounts-on-tiktok).
 
 To provide users younger than 18 with an age-appropriate experience, certain features are not available. Further details are available in our [Help Centre](https://support.tiktok.com/account-and-privacy/account-privacy-settings/privacy-and-safety-settings-for-users-under-age-18).
+
+Where applicable under the laws of your country or region, if you are under the local age of majority or digital consent (typically between 13 and 21 years of age), you may only access or use the Platform, and submit personal information to us, with the explicit consent and under the supervision of your parent or legal guardian; otherwise, you must cease accessing the Platform immediately.
 
 If you are a parent or guardian, our [Guardian's Guide](https://www.tiktok.com/safety/guardians-guide/) contains information and resources to help you understand the Platform and the tools and controls you can use.
 
@@ -200,12 +196,6 @@ We may amend or update this Privacy Policy from time to time. We will notify you
 -----------
 
 If you have questions, complaints or requests regarding this Privacy Policy or wish to exercise your rights, please contact us at: [https://www.tiktok.com/legal/report/privacy](https://www.tiktok.com/legal/report/privacy). We will endeavour to deal with your request as soon as possible. This is without prejudice to your right to make a complaint with a relevant data protection authority, where applicable.
-
-If you disagree with our response, you also have the right to lodge a complaint with the Office of the Australian Information Commissioner (OAIC) at:
-
-Website: [www.oaic.gov.au](https://www.oaic.gov.au/)
-
-Phone: 1300 363 992
 
 **Data Controller(s)**:
 
@@ -438,12 +428,6 @@ To support our global operations:
 
 These entities commit to processing information in compliance with applicable privacy laws and to implementing appropriate security measures to protect your information.
 
-The certain entities in our Corporate Group that are given limited remote access to information described in [What Information TTAN Collects](#what) are located in a number of countries and regions including, but not limited to, Australia, Brazil, China, the European Union, Indonesia, Israel, Japan, Malaysia, the Philippines, Singapore, South Korea, the United Kingdom, and the United States.
-
-For information about how we or our service providers (including service providers outside of your country of residence) process personal information, please contact us using the contact information set out below.
-
-We and our service providers may disclose your personal information if we are required or permitted by applicable law or legal process, which may include lawful access by foreign courts, law enforcement or other government authorities in the jurisdictions in which we or our service providers operate.
-
 **Our Legal Bases and How We Process Your Information**
 -------------------------------------------------------
 
@@ -477,12 +461,13 @@ We may amend or update this TikTok Ad Network Privacy Policy from time to time. 
 
 If you have questions, complaints or requests regarding this Privacy Policy or wish to exercise your rights, please contact us through our Privacy Webform which can be accessed [here](https://www.tiktok.com/legal/report/privacy/webform/en-GB). We will endeavour to deal with your request as soon as possible. This is without prejudice to your right to make a complaint with a relevant data protection authority, where applicable.
 
-If you disagree with our response, you also have the right to lodge a complaint with the Office of the Australian Information Commissioner (OAIC) at:
-
-Website: [www.oaic.gov.au](https://www.oaic.gov.au/)
-
-Phone: 1300 363 992
+Data Protection Officer (DPO). If you wish to contact TikTok's Data Protection Officer, please contact us at: [https://www.tiktok.com/legal/report/DPO](https://www.tiktok.com/legal/report/DPO).
 
 You can also contact us at the following postal address.
 
 *   TikTok Pte. Ltd, 1 Raffles Quay, #26-10, South Tower, Singapore 048583
+
+**Jurisdiction-Specific Links**
+-------------------------------
+
+If you are in Brazil, please refer to the Brazil Privacy Addendum for further information. [https://www.tiktok.com/legal/privacy-addendum-for-brazil](https://www.tiktok.com/legal/privacy-addendum-for-brazil)
