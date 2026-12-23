@@ -28,13 +28,15 @@ We gladly accept, under certain conditions, returns within **45 days of receipt*
 
 2\. What Items Can I Return?
 
+2.1 The following items are non-returnable unless:
+
 Delivery of the item is substantially delayed, or the item is not of acceptable quality (e.g. not fit for purpose, defective, unsafe) or misdescribed, in which case you may reject the items within a reasonable time, in accordance with your rights under the Australia Consumer Law. “reasonable time” here means a period from the time of receiving the items within which it would be reasonable to expect the relevant failure to become apparent, having regard to the type of items, the use to which a consumer is likely to put the items, the length of time for which it is reasonable for the items to be used, and the amount of use to which it is reasonable for the items to be put before such a failure becomes apparent.
 
 | ![image](//img.ltwebstatic.com/images3_ach/2024/09/10/e4/1725956456114362647537af5bf069fb298d29a35b.avif) Non-Returnable Items |
 | --- |
 | •**Bodysuits, swimwear, lingerie, jewelry, beauty, underwear, Event & Party Supplies, DIY Supplies, Pet Supplies and accessories** (except scarves, bags, and mermaid blankets).<br><br>•**Cosmetics if the seal has been broken.**<br><br>•**Free gifts.**<br><br>•**Customized items.** In addition, order cancellation for customized items is not supported.<br><br>•**All other items marked as non-returnable** unless substantially delayed, defective or misdescribed. |
 
-Return requirements for returnable items：
+2.2 Return requirements for returnable items：
 
 | ![image](//img.ltwebstatic.com/images3_ach/2024/09/10/c4/1725956463fda8ca1c288d2b3c875280c5796ea0bf.avif) Wedding Dresses, Suits and other Apparel |
 | --- |
@@ -45,7 +47,7 @@ Return requirements for returnable items：
 | ![image](//img.ltwebstatic.com/images3_ach/2024/09/10/ed/172595647281aa2a5ec981edf3c67197398083c04d.avif) Shoes, Bags and Luggage |
 | --- |
 | Items must be returned in new, unworn, undamaged condition with the original branded boxes and all accessories (shoe-buckles, shoe laces, and dust bags, etc). Shoes must have been tried only on a soft, clean surface. |
-| ![image](//img.ltwebstatic.com/images3_ach/2024/09/10/fc/17259564768c7c3234fa11d3c8182c71cc36e81cae.avif) Furniture |
+| Furniture |
 | --- |
 | Items must be new, unused, undamaged and in the original packaging (including all accessories, manuals, and parts included). |
 | Cell Phones, laptops, projectors, tablets and other electronics |
