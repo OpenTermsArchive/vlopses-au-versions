@@ -197,8 +197,6 @@ We may amend or update this Privacy Policy from time to time. We will notify you
 
 If you have questions, complaints or requests regarding this Privacy Policy or wish to exercise your rights, please contact us at: [https://www.tiktok.com/legal/report/privacy](https://www.tiktok.com/legal/report/privacy). We will endeavour to deal with your request as soon as possible. This is without prejudice to your right to make a complaint with a relevant data protection authority, where applicable.
 
-_Data Protection Officer (DPO)._ If you wish to contact TikTok's Data Protection Officer, please contact us at: [https://www.tiktok.com/legal/report/DPO](https://www.tiktok.com/legal/report/DPO).
-
 **Data Controller(s)**:
 
 If you live in the European Economic Area, or Switzerland, TikTok Technology Limited, an Irish company, and TikTok Information Technologies UK Limited, a UK company, are the joint controllers of your information processed in connection with this Privacy Policy.
