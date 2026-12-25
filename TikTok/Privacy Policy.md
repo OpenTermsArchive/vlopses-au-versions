@@ -87,6 +87,7 @@ We use your information to:
 *   Protect the Platform and defend our legal rights and commercial interests, and those of our Affiliates, users and the public.
 *   Comply with our legal obligations, or as necessary to perform tasks in the public interest, or to protect the vital interests of our users and other people.
 *   Share your information with third party platforms to provide you with features, like content sharing at your request when you integrate your TikTok account with a third party service.
+*   To assess eligibility and availability of loan or credit-related products and services that may be made available to you on the Platform by our Corporate Group.
 
 **How we share your information**
 ---------------------------------
