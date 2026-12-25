@@ -87,7 +87,6 @@ We use your information to:
 *   Protect the Platform and defend our legal rights and commercial interests, and those of our Affiliates, users and the public.
 *   Comply with our legal obligations, or as necessary to perform tasks in the public interest, or to protect the vital interests of our users and other people.
 *   Share your information with third party platforms to provide you with features, like content sharing at your request when you integrate your TikTok account with a third party service.
-*   To assess eligibility and availability of loan or credit-related products and services that may be made available to you on the Platform by our Corporate Group.
 
 **How we share your information**
 ---------------------------------
@@ -461,6 +460,8 @@ We may amend or update this TikTok Ad Network Privacy Policy from time to time. 
 --------------
 
 If you have questions, complaints or requests regarding this Privacy Policy or wish to exercise your rights, please contact us through our Privacy Webform which can be accessed [here](https://www.tiktok.com/legal/report/privacy/webform/en-GB). We will endeavour to deal with your request as soon as possible. This is without prejudice to your right to make a complaint with a relevant data protection authority, where applicable.
+
+Data Protection Officer (DPO). If you wish to contact TikTok's Data Protection Officer, please contact us at: [https://www.tiktok.com/legal/report/DPO](https://www.tiktok.com/legal/report/DPO).
 
 You can also contact us at the following postal address.
 
