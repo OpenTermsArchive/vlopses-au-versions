@@ -461,13 +461,6 @@ We may amend or update this TikTok Ad Network Privacy Policy from time to time. 
 
 If you have questions, complaints or requests regarding this Privacy Policy or wish to exercise your rights, please contact us through our Privacy Webform which can be accessed [here](https://www.tiktok.com/legal/report/privacy/webform/en-GB). We will endeavour to deal with your request as soon as possible. This is without prejudice to your right to make a complaint with a relevant data protection authority, where applicable.
 
-Data Protection Officer (DPO). If you wish to contact TikTok's Data Protection Officer, please contact us at: [https://www.tiktok.com/legal/report/DPO](https://www.tiktok.com/legal/report/DPO).
-
 You can also contact us at the following postal address.
 
 *   TikTok Pte. Ltd, 1 Raffles Quay, #26-10, South Tower, Singapore 048583
-
-**Jurisdiction-Specific Links**
--------------------------------
-
-If you are in Brazil, please refer to the Brazil Privacy Addendum for further information. [https://www.tiktok.com/legal/privacy-addendum-for-brazil](https://www.tiktok.com/legal/privacy-addendum-for-brazil)
