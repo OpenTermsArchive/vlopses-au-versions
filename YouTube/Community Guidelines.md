@@ -1690,7 +1690,7 @@ Please remember these are just some examples, and don't post content if you thin
 Age-restricted content
 ----------------------
 
-Sometimes content doesn't violate our policies, but it may not be appropriate for viewers under 18.
+Sometimes content doesn't violate our policies, but it may not be appropriate for viewers under 18. Creators should ensure all relevant local regulations and platform restrictions are followed.
 
 Examples of age-restricted content
 ----------------------------------
@@ -1698,8 +1698,6 @@ Examples of age-restricted content
 *   Content that promotes a cannabis dispensary.
 *   Content that reviews brands of nicotine e-liquid.
 *   Content that facilitates access to, promotes, or depicts online gambling, and social/sweepstakes casinos, including content from certified sites.
-
-**Note**: We may make exceptions for some betting content under certain circumstances. For example, content featuring sports betting from Google-certified providers or promotion of Google-certified online gambling sites during the course of a live sporting event, may be allowed for all audiences. Creators should ensure all relevant local regulations and platform restrictions are followed.
 
 Educational, documentary, scientific, or artistic content
 ---------------------------------------------------------
