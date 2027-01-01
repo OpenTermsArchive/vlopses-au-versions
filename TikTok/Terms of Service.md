@@ -276,7 +276,7 @@ You agree to check these Terms regularly so you stay up to date, and to review t
 **8\. Indemnity**
 -----------------
 
-To the fullest extent allowed by law, you shall defend, indemnify, and hold harmless TikTok, its Affiliates, TikTok USDS, and their officers, directors, employees, agents and advisors against any and all claims, demands, damages, injunctions, orders, awards, settlements, losses, liabilities, liens, encumbrances, and causes of action of every kind, and all costs and expenses (including attorneys' fees and other costs of arbitration, litigation, defense, or settlement) that arise from or relate to your use of the Platform, including any breach of these Terms. Here is the key point: if someone brings a claim against us because of your actions or how you used the Platform, you are responsible for paying our costs or losses we may face as a result.
+You agree to defend, indemnify, and hold harmless TikTok, its parents, subsidiaries, Affiliates, TikTok USDS and each of their respective officers, directors, employees, agents and advisors from any and all claims, demands, damages, injunctions, orders, awards, settlements, losses, liabilities, liens, encumbrances, causes of action, of every kind and character, costs (including attorneys’ fees and other costs of arbitration, litigation, defense, or settlement), and expenses caused by a breach of your obligations, representations and warranties under these Terms.
 
 **_In short: You agree to defend, indemnify, and hold harmless certain entities and individuals in accordance with the above._**
 
