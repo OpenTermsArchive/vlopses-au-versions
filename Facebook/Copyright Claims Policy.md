@@ -99,7 +99,7 @@ What information do I need to include in a trademark report to Meta?
 
 What happens when I submit a trademark report to Meta?
 
-Report an advertisement for intellectual property infringement on Facebook
+How to report intellectual property infringement in Facebook ads
 
 Report a third-party app on Facebook that you think infringes your intellectual property
 
@@ -843,7 +843,7 @@ Learn more about what you can do if you think that your [account was disabled by
 Related articles
 ----------------
 
-[Report an advertisement for intellectual property infringement on Facebook](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
+[How to report intellectual property infringement in Facebook ads](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
@@ -855,7 +855,7 @@ Related articles
 
 Related articles
 
-[Report an advertisement for intellectual property infringement on Facebook
+[How to report intellectual property infringement in Facebook ads
 
 * * *](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
@@ -890,16 +890,6 @@ How to report trademark infringement on Facebook
 
 Copy link
 
-Report trademark infringement
-
-Who can report trademark infringement?
-
-What information is shared?
-
-I can't use the form
-
-I have a different question
-
 Meta can't adjudicate disputes between third parties, and so we wouldn't be in a position to act on trademark reports that require an in-depth trademark analysis or a real-world dispute outside Facebook. In these situations, rather than contacting Meta, you may want to contact the party that you believe is infringing your rights directly, or seek any resolution in court or by other judicial means.
 
 You can report trademark infringement to Meta by [filling in the trademark report form](https://www.facebook.com/help/ipreporting/report/trademark).
@@ -913,7 +903,7 @@ Please note that we regularly provide the rights owner's name, your email and th
 Related articles
 ----------------
 
-[Report an advertisement for intellectual property infringement on Facebook](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
+[How to report intellectual property infringement in Facebook ads](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
@@ -925,7 +915,7 @@ Related articles
 
 Related articles
 
-[Report an advertisement for intellectual property infringement on Facebook
+[How to report intellectual property infringement in Facebook ads
 
 * * *](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
@@ -979,7 +969,7 @@ Related articles
 
 [Report a Facebook profile or Page pretending to be you or someone else](https://www.facebook.com/help/174210519303259/?helpref=related_articles)
 
-[Report an advertisement for intellectual property infringement on Facebook](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
+[How to report intellectual property infringement in Facebook ads](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
@@ -995,7 +985,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/174210519303259/?helpref=related_articles)
 
-[Report an advertisement for intellectual property infringement on Facebook
+[How to report intellectual property infringement in Facebook ads
 
 * * *](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
@@ -1111,7 +1101,7 @@ Related articles
 
 [How to report trademark infringement on Facebook](https://www.facebook.com/help/191999230901156/?helpref=related_articles)
 
-[Report an advertisement for intellectual property infringement on Facebook](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
+[How to report intellectual property infringement in Facebook ads](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
 [Report content on Facebook](https://www.facebook.com/help/1380418588640631/?helpref=related_articles)
 
@@ -1129,7 +1119,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/191999230901156/?helpref=related_articles)
 
-[Report an advertisement for intellectual property infringement on Facebook
+[How to report intellectual property infringement in Facebook ads
 
 * * *](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
@@ -1300,8 +1290,8 @@ Resolve issues, make changes and get support in real time
 *   [Policies](https://www.facebook.com/help/463972400461409/?helpref=breadcrumb)
 *   [Intellectual property](https://www.facebook.com/help/399224883474207/?helpref=breadcrumb)
 
-Report an advertisement for intellectual property infringement on Facebook
-==========================================================================
+How to report intellectual property infringement in Facebook ads
+================================================================
 
 Copy link
 
@@ -1338,13 +1328,13 @@ Related articles
 
 [Repeated intellectual property infringement on Facebook](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
+[What to do before you report IP infringement on Facebook](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
+
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[How to report trademark infringement on Facebook](https://www.facebook.com/help/191999230901156/?helpref=related_articles)
+[What to do if Facebook removed your content for IP infringement](https://www.facebook.com/help/365111110185763/?helpref=related_articles)
 
-[About reports for infringement for someone else's IP on Facebook](https://www.facebook.com/help/401678573192627/?helpref=related_articles)
-
-[What to do before you report IP infringement on Facebook](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
+[What happens when you submit a copyright report to Meta](https://www.facebook.com/help/364993690187480/?helpref=related_articles)
 
 Related articles
 
@@ -1352,19 +1342,19 @@ Related articles
 
 * * *](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
+[What to do before you report IP infringement on Facebook
+
+* * *](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
+
 [How to retract an intellectual property report on Facebook
 
 * * *](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
 
-[How to report trademark infringement on Facebook
+[What to do if Facebook removed your content for IP infringement
 
-* * *](https://www.facebook.com/help/191999230901156/?helpref=related_articles)
+* * *](https://www.facebook.com/help/365111110185763/?helpref=related_articles)
 
-[About reports for infringement for someone else's IP on Facebook
-
-* * *](https://www.facebook.com/help/401678573192627/?helpref=related_articles)
-
-[What to do before you report IP infringement on Facebook](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
+[What happens when you submit a copyright report to Meta](https://www.facebook.com/help/364993690187480/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -1402,7 +1392,7 @@ Related articles
 
 [Repeated intellectual property infringement on Facebook](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
-[Report an advertisement for intellectual property infringement on Facebook](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
+[How to report intellectual property infringement in Facebook ads](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
 [What to do if someone is harassing you in an app on Facebook](https://www.facebook.com/help/219438578084704/?helpref=related_articles)
 
@@ -1418,7 +1408,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
-[Report an advertisement for intellectual property infringement on Facebook
+[How to report intellectual property infringement in Facebook ads
 
 * * *](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
@@ -1466,7 +1456,7 @@ Related articles
 
 [Repeated intellectual property infringement on Facebook](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
-[Report an advertisement for intellectual property infringement on Facebook](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
+[How to report intellectual property infringement in Facebook ads](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
 [Report content on Facebook](https://www.facebook.com/help/1380418588640631/?helpref=related_articles)
 
@@ -1480,7 +1470,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
-[Report an advertisement for intellectual property infringement on Facebook
+[How to report intellectual property infringement in Facebook ads
 
 * * *](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
@@ -1706,7 +1696,7 @@ Facebook removed content as a result of my copyright report. What information is
 
 What happens when you submit a copyright report to Meta
 
-Report an advertisement for intellectual property infringement on Facebook
+How to report intellectual property infringement in Facebook ads
 
 Report a third-party app on Facebook that you think infringes your intellectual property
 
@@ -1735,14 +1725,6 @@ What is copyright and what does it protect?
 ===========================================
 
 Copy link
-
-What does copyright protect?
-
-What is an original work?
-
-What is not protected by copyright?
-
-I have a different question
 
 In most countries, copyright is a legal right that protects original works of authorship. Typically, if you create an original work, you have a copyright from the moment that you create it.
 
@@ -1877,16 +1859,6 @@ What rights do I have as a copyright owner?
 ===========================================
 
 Copy link
-
-What rights do I have?
-
-What is copyright infringement?
-
-How do I grant permission?
-
-How do I prevent others from using my work?
-
-I have a different question
 
 As a copyright owner, you have certain rights under the law. These include the right to stop others from copying or distributing your work, or from creating new works based on your work. Copyright infringement generally occurs when a person engages in one of these activities without the copyright owner's permission.
 
@@ -2687,7 +2659,7 @@ Related articles
 
 [What information do I need to include in a trademark report to Meta?](https://www.facebook.com/help/303715969677454/?helpref=related_articles)
 
-[Report an advertisement for intellectual property infringement on Facebook](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
+[How to report intellectual property infringement in Facebook ads](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
 [How to avoid copyright infringement when you post on Facebook](https://www.facebook.com/help/308895412492789/?helpref=related_articles)
 
@@ -2705,7 +2677,7 @@ Related articles
 
 * * *](https://www.facebook.com/help/303715969677454/?helpref=related_articles)
 
-[Report an advertisement for intellectual property infringement on Facebook
+[How to report intellectual property infringement in Facebook ads
 
 * * *](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
